@@ -41,8 +41,8 @@ Scripts are numbered in the order they were run inside each folder.
 ## Software
 
 R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.26.0, coloc 5.2.1,
-TwoSampleMR 0.6.9, scTenifoldKnk 1.0.3 with the patch described in
-`05_perturbation/PATCH_scTenifoldKnk.md`, scTenifoldNet 1.4.3, clusterProfiler,
+TwoSampleMR 0.6.9, scTenifoldNet 1.4.3 with the row-scaling modification
+described in `05_perturbation/PATCH_scTenifoldKnk.md`, clusterProfiler,
 ggplot2, patchwork) and Python 3.11 (pandas, openpyxl, python-docx) for stream
 parsing of the 21-million-row FinnGen file and for document assembly.
 
@@ -70,12 +70,16 @@ your local copy of the data.
 
 ## Virtual perturbation
 
-`05_perturbation/01_run_scTenifoldKnk.R` calls `scTenifoldKnk()` with the
-arguments `ifko = "KO"` or `ifko = "over"` and `expfold = 3`. The released
-package only supports knockout; the additional mode and the one-line change that
-implements it are documented in `05_perturbation/PATCH_scTenifoldKnk.md`.
-Four units are knockouts (the target's outgoing edges are set to zero) and one
-is an overexpression (the same row is multiplied by three). Each network is
+`05_perturbation/01_run_scTenifoldKnk.R` applies the perturbation to the
+transposed consensus network, so rows are outgoing regulatory edges. Knockout
+sets the target row to zero; overexpression multiplies the same row by three
+(`expfold = 3`) without changing the input expression matrix or the target's
+own expression values. The overexpression step is an operational threefold
+network-level gain-of-function, adapted conceptually from the virtual knockout
+of `scTenifoldKnk` and implemented with the public `scTenifoldNet` routines; the
+single line that differs and the shared build are documented in
+`05_perturbation/PATCH_scTenifoldKnk.md`.
+Four units are knockouts and one is an overexpression. Each network is
 built within a single group, so five units give ten networks.
 
 ## Note on inferCNV

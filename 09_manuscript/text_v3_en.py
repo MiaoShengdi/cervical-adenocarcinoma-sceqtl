@@ -220,20 +220,26 @@ ART = [
        "section per group cannot separate biology from section-to-section variation."),
 
  ("H2", "2.9. Virtual perturbation"),
- ("P", "Perturbation was simulated with scTenifoldKnk 1.0.3 [{R:osorio2022}], patched to add an "
-       "overexpression mode. For each subset and each group separately, the target gene was added to the "
-       "10,000 most variable genes (vst); cells were filtered at 1,000 counts and 10% mitochondrial reads, "
-       "and a network was reconstructed from ten principal-component-regression networks of 500 cells each "
-       "(q = 0.90, three components), combined by CANDECOMP/PARAFAC decomposition (K = 3). The adjacency "
-       "matrix was made strictly directed (lambda = 0) and transposed so that rows denote source genes, and "
-       "was then perturbed in one of two ways. In knockout mode the whole outgoing row of the target was set "
-       "to zero, so the gene can no longer act on any downstream gene. In overexpression mode the same row "
-       "was multiplied by three, so the gene becomes a stronger source while its own inputs are untouched. "
-       "Manifold alignment (d = 2) between the wild-type and the perturbed matrix, followed by dRegulation, "
-       "gave one Z score and one chi-square P value per gene; genes were ranked by |Z| and adjusted with "
-       "Benjamini\u2013Hochberg within each network. The two modes change the same row in opposite directions, "
-       "so a downstream gene that responds to both indicates a dependency on the node rather than on the "
-       "direction of the manipulation."),
+ ("P", "Perturbation was applied to the reconstructed network rather than to the expression matrix. "
+       "For each subset and each group separately, the target gene was added to the 10,000 most variable "
+       "genes (vst); cells were filtered at 1,000 counts and 10% mitochondrial reads, and a consensus "
+       "network was reconstructed from ten principal-component-regression networks of 500 cells each "
+       "(q = 0.90, three components), combined by rank-3 CANDECOMP/PARAFAC decomposition (K = 3). "
+       "Directional pruning was disabled (lambda = 0) and the consensus matrix was transposed so that rows "
+       "denote outgoing regulatory edges. Knockout set the whole outgoing row of the target to zero. "
+       "Overexpression multiplied the same row by three, which trebles the outgoing regulatory weights of "
+       "the target without altering the input expression matrix or the target's own expression values; "
+       "operationally this is a threefold network-level gain-of-function of CMTM8 regulatory output. The "
+       "overexpression step was adapted conceptually from the virtual knockout of scTenifoldKnk "
+       "[{R:osorio2022}] and implemented with the public scTenifoldNet routines, the only change being that "
+       "the row is scaled rather than zeroed; the modification and the shared build are documented in the "
+       "repository. Unperturbed and perturbed networks were embedded in two dimensions, and genes were "
+       "ranked by the Euclidean displacement between the two embeddings. Following the published "
+       "formulation, distances were Box-Cox normalised, the squared displacement of each gene was divided "
+       "by the mean squared displacement computed after excluding the gene with the largest deviation, and "
+       "P values were taken from a chi-square distribution with one degree of freedom and adjusted by "
+       "Benjamini-Hochberg within each network. The resulting statistic is a network perturbation score, "
+       "not an expression fold change, and no direction of target-gene regulation was inferred from it."),
 
  ("P", "Four units used knockout (PRMT2 in CD4 memory, CD8 effector-memory and CD8 cytotoxic cells, "
        "SERPINB6 in CD8 cytotoxic cells) and one used overexpression (CMTM8 in CD4 memory cells, fold 3). "
@@ -257,10 +263,11 @@ ART = [
 
  ("H2", "2.11. Software and reproducibility"),
  ("P", "Analyses used R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.26.0, coloc 5.2.1, TwoSampleMR "
-       "0.6.9, scTenifoldKnk 1.0.3 with the modification described below, scTenifoldNet 1.4.3) and "
-       "Python 3.11 for stream parsing of the 21-million-row FinnGen file. The patched scTenifoldKnk "
-       "build differs from the release by one two-line switch and the two arguments that drive it "
-       "(ifko, expfold), which change the perturbation from edge deletion to edge scaling. All scripts, "
+       "0.6.9, scTenifoldNet 1.4.3, and a single row-scaling modification of the scTenifoldNet routines for "
+       "overexpression; scTenifoldKnk 1.0.3 is cited as the conceptual source of the knockout formulation) and "
+       "Python 3.11 for stream parsing of the 21-million-row FinnGen file. The overexpression "
+       "modification is one line: the outgoing row is multiplied by the fold instead of being set to "
+       "zero. All scripts, "
        "with the patch note, are deposited at https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl, so that the "
        "difference between the earlier and the present colocalization values can be reproduced."),
 
