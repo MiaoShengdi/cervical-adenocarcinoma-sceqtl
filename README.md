@@ -79,6 +79,16 @@ network-level gain-of-function, adapted conceptually from the virtual knockout
 of `scTenifoldKnk` and implemented with the public `scTenifoldNet` routines; the
 single line that differs and the shared build are documented in
 `05_perturbation/PATCH_scTenifoldKnk.md`.
+
+The corresponding source package is in
+`05_perturbation/scTenifoldKnk_overexp/`. It is a modified copy of
+`scTenifoldKnk` 1.0.3 with an `ifko = "over"` / `expfold` branch; the original
+authors, citation and GPL-2.0 licence are retained. Console messages were
+neutralised, with no change to the computation. Install with
+`remotes::install_local("05_perturbation/scTenifoldKnk_overexp/scTenifoldKnk_overexp_1.0.3.tar.gz", repos = NULL, type = "source")`
+and run the CMTM8 unit with `ifko = "over", expfold = 3`. See the folder
+`README.md` and `NOTICE` for the exact diff and provenance.
+
 Four units are knockouts and one is an overexpression. Each network is
 built within a single group, so five units give ten networks.
 

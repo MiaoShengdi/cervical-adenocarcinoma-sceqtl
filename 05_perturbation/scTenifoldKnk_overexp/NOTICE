@@ -1,0 +1,25 @@
+NOTICE
+======
+
+This directory contains a modified copy of scTenifoldKnk 1.0.3.
+
+Original package: scTenifoldKnk
+Original repository: https://github.com/cailab-tamu/scTenifoldKnk
+Original authors: Daniel Osorio, Yan Zhong, Guanxun Li, Qian Xu, Yongjuan Yang,
+Yanan Tian, Robert Chapkin, Jianhua Huang, James J. Cai.
+Original licence: GPL (>= 2). See the package DESCRIPTION.
+
+Modifications for this copy:
+- Added `ifko = "over"` and `expfold` arguments.
+- In overexpression mode, multiplies the target row of the transposed
+  consensus network by `expfold` instead of setting it to zero.
+- Replaced Chinese console/progress messages with neutral English messages and
+  removed promotional text from those messages.
+- Added documentation for `ifko` and `expfold`.
+
+No other functional change was made. The original author headers, citation and
+licence are retained. This modified copy is distributed under GPL (>= 2).
+
+The console-message changes are cosmetic and do not alter the network
+construction, perturbation, manifold alignment, differential regulation or
+multiple-testing procedure.
