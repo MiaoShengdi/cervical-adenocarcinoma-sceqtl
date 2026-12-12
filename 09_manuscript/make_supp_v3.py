@@ -1,5 +1,3 @@
-# --------------------------------------------------------------
-
 # -*- coding: utf-8 -*-
 """生成 IJMS v3 补充表 S1–S7。"""
 import csv, os
@@ -16,6 +14,7 @@ OUT = os.path.join(ROOT, r"论文撰写\IJMS_Article_v3_Supplementary_Tables.xls
 HDR = Font(bold=True, size=10)
 FILL = PatternFill("solid", fgColor="E8E8E8")
 
+
 def sheet(wb, name, rows, widths, freeze="A2", wrap_cols=()):
     ws = wb.create_sheet(name)
     for r in rows:
@@ -31,6 +30,7 @@ def sheet(wb, name, rows, widths, freeze="A2", wrap_cols=()):
         for idx, c in enumerate(row, 1):
             c.alignment = Alignment(vertical="top", wrap_text=(idx in wrap_cols))
     return ws
+
 
 wb = Workbook()
 wb.remove(wb.active)

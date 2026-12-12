@@ -1,5 +1,3 @@
-# --------------------------------------------------------------
-
 # -*- coding: utf-8 -*-
 """IJMS v3 英文正文（1 Introduction – 5 Conclusions，约 4000 词）。{R:key} 由构建脚本编号。"""
 
@@ -184,12 +182,11 @@ ART = [
 
  ("H2", "2.11. Software and reproducibility"),
  ("P", "Analyses used R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.14.2, coloc 5.2.1, TwoSampleMR "
-       "0.6.9, scTenifoldKnk 1.4.3, scTenifoldNet 1.4.3) and Python 3.11 for stream parsing of the "
-       "21-million-row FinnGen file. The patched scTenifoldKnk build differs from the released version by a "
-       "single argument that switches the perturbation from edge deletion to edge scaling. Scripts for the "
-       "companion squamous-cell analysis, which use the same build, are deposited at "
-       "https://github.com/yyyyyyyyLLLL; the scripts written for the adenocarcinoma endpoint are being added "
-       "to the same repository and are available from the corresponding author in the meantime, so that the "
+       "0.6.9, scTenifoldKnk 1.0.3 with the modification described below, scTenifoldNet 1.4.3) and "
+       "Python 3.11 for stream parsing of the 21-million-row FinnGen file. The patched scTenifoldKnk "
+       "build differs from the release by one two-line switch and the two arguments that drive it "
+       "(ifko, expfold), which change the perturbation from edge deletion to edge scaling. All scripts, "
+       "with the patch note, are deposited at https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl, so that the "
        "difference between the earlier and the present colocalization values can be reproduced."),
 
  ("H1", "3. Results"),

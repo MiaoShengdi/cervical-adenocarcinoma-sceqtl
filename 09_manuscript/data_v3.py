@@ -1,5 +1,3 @@
-# --------------------------------------------------------------
-
 # -*- coding: utf-8 -*-
 """IJMS v3（按模拟审稿意见逐条修改后的重建稿）共用数据。"""
 
@@ -221,9 +219,10 @@ BACK_EN = [
   "pairs with at least three instruments (MR-Egger, Cochran's Q, I\u00b2). Table S4: colocalization "
   "parameters and PP.H0\u2013H4 for all 28 pairs. Table S5: donor-level expression statistics. Table S6: "
   "nomenclature mapping between OneK1K cell types and the subsets used here. Table S7: per-sample "
-  "sequencing and quality-control metrics. Code and intermediate files: https://github.com/yyyyyyyyLLLL "
-  "(companion squamous-cell project); the scripts written for the adenocarcinoma endpoint are available "
-  "from the corresponding author."),
+  "sequencing and quality-control metrics. Code and intermediate files: "
+  "https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl, which contains every script for the "
+  "adenocarcinoma endpoint and a note documenting the two lines that differ from the released "
+  "perturbation build."),
  ("Author Contributions",
   "Conceptualization, Y.Z.; methodology, S.M. and C.O.; formal analysis, S.M.; data curation, C.O. and "
   "J.W.; writing\u2014original draft, C.O. and S.M.; writing\u2014review and editing, J.G. and Y.Z.; "
@@ -242,10 +241,9 @@ BACK_EN = [
  ("Data Availability Statement",
   "All primary data are public: FinnGen release 12 (https://www.finngen.fi/), OneK1K summary statistics "
   "(https://onek1k.org/), and GEO accessions GSE208653, GSE208654 and GSE197461. Derived tables are "
-  "provided in the Supplementary Materials. Analysis code is deposited at https://github.com/yyyyyyyyLLLL "
-  "for the companion squamous-cell project, which uses the same patched perturbation build; the scripts "
-  "for the adenocarcinoma endpoint are available from the corresponding author and will be deposited in "
-  "the same repository before publication."),
+  "provided in the Supplementary Materials. Analysis code is deposited at "
+  "https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl and covers every analysis reported "
+  "here, from the MR screen to the final figures."),
  ("Conflicts of Interest",
   "The authors declare no conflicts of interest."),
  ("Use of Generative Artificial Intelligence",
@@ -258,7 +256,7 @@ BACK_ZH = [
   "表S1：STROBE-MR清单。表S2：全部12,309个基因\u2013细胞MR估计及工具变量、等位基因对齐类别、F统计量与Steiger方向性。"
   "表S3：工具变量≥3的1,053个基因\u2013细胞对的敏感性分析（MR-Egger、Cochran Q、I\u00b2）。表S4：28个共定位对的参数与PP.H0\u2013H4。"
   "表S5：供者层面表达统计。表S6：OneK1K细胞类型与本文亚群命名对照。表S7：每样本测序与质控指标。"
-  "代码与中间文件：https://github.com/yyyyyyyyLLLL（同源鳞癌项目）；针对腺癌终点编写的脚本可向通讯作者索取。"),
+  "代码与中间文件：https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl（腺癌全部脚本，含补丁版扰动程序及两行改动说明）。"),
  ("作者贡献",
   "研究构思：张勇；方法学：苗圣笛、欧晨宏；统计分析：苗圣笛；数据整理：欧晨宏、武金锌；初稿撰写：欧晨宏、苗圣笛；"
   "审阅与修订：郭洁、张勇；可视化：苗圣笛；指导：张勇；经费获取：张勇。欧晨宏与苗圣笛同等贡献，共同第一作者。"
@@ -271,8 +269,8 @@ BACK_ZH = [
   "不适用；本研究未招募新的受试者。"),
  ("数据可得性声明",
   "全部原始数据均为公开数据：FinnGen第12版（https://www.finngen.fi/）、OneK1K汇总统计（https://onek1k.org/），"
-  "以及GEO编号GSE208653、GSE208654与GSE197461。派生表格见补充材料。分析代码存于https://github.com/yyyyyyyyLLLL"
-  "（同源鳞癌项目，使用同一补丁版扰动程序）；针对腺癌终点编写的脚本可向通讯作者索取，并将在发表前存入同一仓库。"),
+  "以及GEO编号GSE208653、GSE208654与GSE197461。派生表格见补充材料。分析代码存于"
+  "https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl，覆盖本文从MR筛查到成图的全部分析。"),
  ("利益冲突",
   "作者声明无利益冲突。"),
  ("生成式人工智能使用声明",

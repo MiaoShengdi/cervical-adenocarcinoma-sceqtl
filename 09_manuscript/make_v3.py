@@ -1,5 +1,3 @@
-# --------------------------------------------------------------
-
 # -*- coding: utf-8 -*-
 """构建 IJMS v3 稿件（EN/CN），自动编号参考文献。"""
 import os, re, sys
@@ -16,6 +14,7 @@ import data_v3 as D
 OUT = r"E:\宫颈腺癌sceqtl\论文撰写"
 TOKEN = re.compile(r"\{R:([A-Za-z0-9_,]+)\}")
 
+
 def merge_tokens(text):
     """把相邻的 {R:a};{R:b} 合并成 {R:a,b}。"""
     pat = re.compile(r"\{R:([A-Za-z0-9_]+)\}(\s*[;,]\s*)\{R:([A-Za-z0-9_,]+)\}")
@@ -24,6 +23,7 @@ def merge_tokens(text):
         if new == text:
             return text
         text = new
+
 
 def number_refs(art):
     order, cache = [], {}
@@ -45,6 +45,7 @@ def number_refs(art):
         out.append((kind, TOKEN.sub(repl, merge_tokens(text)) if isinstance(text, str) else text))
     return out, order
 
+
 def count_words(art, cn=False):
     n, sec, cur = 0, {}, "front"
     for kind, key in art:
@@ -57,6 +58,7 @@ def count_words(art, cn=False):
     for k, v in sec.items():
         print("   %-40s %d" % (k, v))
     return n
+
 
 def build(fname, cn=False):
     art_src = __import__("text_v3_zh" if cn else "text_v3_en").ART
@@ -135,6 +137,7 @@ def build(fname, cn=False):
     path = os.path.join(OUT, fname)
     doc.save(path)
     print("saved", path, "| refs:", len(order))
+
 
 if __name__ == "__main__":
     from text_v3_en import ART as AE

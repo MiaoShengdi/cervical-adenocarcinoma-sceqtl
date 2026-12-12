@@ -1,5 +1,3 @@
-# --------------------------------------------------------------
-
 # -*- coding: utf-8 -*-
 """IJMS v3 中文正文（与英文版逐段对应）。{R:key} 由构建脚本编号。"""
 
@@ -119,10 +117,9 @@ ART = [
 
  ("H2", "2.11. 软件与可复现性"),
  ("P", "分析使用R 4.4.2（Seurat 5.1.0、Harmony 1.2.0、inferCNV 1.14.2、coloc 5.2.1、TwoSampleMR 0.6.9、"
-       "scTenifoldKnk 1.4.3、scTenifoldNet 1.4.3）与Python 3.11（流式解析2,100万行FinnGen文件）。补丁版"
-       "scTenifoldKnk与发行版只差一个参数，用于把扰动方式由删除出边切换为放大出边。同源的鳞癌分析脚本（使用同一补丁版）存于"
-       "https://github.com/yyyyyyyyLLLL；针对腺癌终点编写的脚本正在加入同一仓库，此前可向通讯作者索取，以便复现共定位"
-       "新旧数值的差异。"),
+       "scTenifoldKnk 1.0.3（改动见下）、scTenifoldNet 1.4.3）与Python 3.11（流式解析2,100万行FinnGen文件）。"
+       "补丁版scTenifoldKnk与发行版只差一个两行开关及其两个参数（ifko与expfold），用于把扰动方式由删除出边切换为放大出边。"
+       "全部脚本与补丁说明存于https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl，以便复现共定位新旧数值的差异。"),
 
  ("H1", "3. 结果"),
 

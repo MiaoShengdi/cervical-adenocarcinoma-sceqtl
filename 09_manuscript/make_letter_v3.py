@@ -1,5 +1,3 @@
-# --------------------------------------------------------------
-
 # -*- coding: utf-8 -*-
 """生成中文逐条答复信（对照模拟审稿意见）。"""
 import os
@@ -106,10 +104,11 @@ NOTES = [
   "每个检验区间至多含一个可信 eQTL 信号，且 142 例结局不支持精细定位；已在方法 2.5 说明理由，并在讨论指出其前提是疾病侧先有信号。"),
  ("未采纳：加做鳞癌对照终点",
   "可作为下一步（C3_CERVIX_SQUAM_EXALLC，232 例），但会改变本文“ADC 特异”的定位与篇幅，需与编辑沟通后再定。"),
- ("待定：代码公开方式",
-  "现表述为：同源鳞癌项目脚本（含同一补丁版扰动程序）存于 GitHub（yyyyyyyyLLLL），腺癌脚本可向通讯作者索取并在发表前"
-  "存入同一仓库。建议投稿前把腺癌脚本推入该仓库，或将两者一起打包为匿名 Zenodo 镜像，接收后转正式仓库。"),
+ ("已解决：代码公开方式",
+   "腺癌全部脚本（78个文件、9个目录，已去水印并统一编码）已公开于https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl，"
+   "稿件中三处链接已同步替换；建议接收后打包为Zenodo镜像以取得DOI。"),
 ]
+
 
 def para(doc, text, size=10.5, bold=False, after=6, indent=0.0, cn=True):
     p = doc.add_paragraph()
@@ -123,6 +122,7 @@ def para(doc, text, size=10.5, bold=False, after=6, indent=0.0, cn=True):
     p.paragraph_format.line_spacing = 1.25
     if indent:
         p.paragraph_format.first_line_indent = Cm(indent)
+
 
 doc = Document()
 sec = doc.sections[0]
