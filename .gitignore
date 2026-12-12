@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Rproj.user
+__pycache__/
+*.pyc
+*.rds
+*.RDS
+*.h5ad
+*.h5
+*.loom
+*.mtx.gz
+figs/
+tables/
+output/
