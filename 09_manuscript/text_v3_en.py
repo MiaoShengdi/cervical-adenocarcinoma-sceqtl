@@ -152,7 +152,7 @@ ART = [
        "section per group cannot separate biology from section-to-section variation."),
 
  ("H2", "2.9. Virtual perturbation"),
- ("P", "Perturbation was simulated with scTenifoldKnk 1.4.3 [{R:osorio2022}], patched to add an overexpression "
+ ("P", "Perturbation was simulated with scTenifoldKnk 1.0.3 [{R:osorio2022}], patched to add an overexpression "
        "mode. For each subset and each group separately, the target gene was added to the 10,000 most "
        "variable genes (vst); cells were filtered at 1,000 counts and 10% mitochondrial reads, and a network "
        "was reconstructed from ten principal-component-regression networks of 500 cells each (q = 0.90, "
