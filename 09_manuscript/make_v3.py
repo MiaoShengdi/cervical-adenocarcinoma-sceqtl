@@ -38,7 +38,7 @@ def number_refs(art):
                 order.append(k)
                 cache[k] = len(order)
             nums.append(cache[k])
-        return "[" + ",".join(str(n) for n in sorted(set(nums))) + "]"
+        return ",".join(str(n) for n in sorted(set(nums)))
 
     out = []
     for kind, text in art:

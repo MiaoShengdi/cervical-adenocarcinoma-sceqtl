@@ -16,33 +16,32 @@ EQUAL_EN = "\u2020 These authors contributed equally to this work and share firs
 EQUAL_ZH = "\u2020 同等贡献，共同第一作者。"
 
 ABSTRACT_EN = (
-    "Cervical adenocarcinoma (ADC) is the histological subtype of cervical cancer whose relative "
-    "incidence is rising and whose stage-for-stage survival is poorer, yet its T-cell biology remains "
-    "poorly defined. We asked whether cell-type-specific, genetically predicted expression of T-cell "
-    "genes is associated with ADC, and whether the nominated genes can be detected in ADC tissue. "
-    "Instruments came from the OneK1K single-cell eQTL resource (14 immune cell types) and the outcome "
-    "was FinnGen R12 ADC (142 cases, 222,078 controls). Among 12,309 gene\u2013cell estimates, 714 (5.8%) "
-    "were nominally significant (\u03bbGC = 1.084) and nine passed FDR, five of them inside the MHC. "
-    "PRMT2, CMTM8 and SERPINB6 were nominal only (q \u2265 0.27). Colocalization of 28 gene\u2013cell pairs gave "
-    "PP.H4 \u2264 0.17 with PP.H1 = 0.79\u20130.92, indicating that the expression and disease signals do not "
-    "share a causal variant. In 62,579 cervical cells from four normal and six ADC donors, regulatory T "
-    "cells and exhausted CD8 T cells were expanded in ADC, yet donor-level expression of the three genes "
-    "did not differ (all P \u2265 0.067). Virtual perturbation was dominated by dissociation- and "
-    "ribosome-related genes, leaving only one interpretable network. We provide a calibrated, fully "
-    "documented resource and a shortlist of testable hypotheses rather than a causal claim; larger ADC "
-    "cohorts and protein-level measurements are required before clinical use."
+    "Cervical adenocarcinoma (ADC) is the cervical cancer subtype with rising relative incidence and "
+    "poorer stage-for-stage survival, yet its T-cell biology remains poorly defined. We asked whether "
+    "cell-type-specific, genetically predicted expression of T-cell genes is associated with ADC and "
+    "whether nominated genes can be detected in ADC tissue. Instruments came from the OneK1K single-cell "
+    "eQTL resource (14 immune cell types), and the outcome was FinnGen R12 ADC (142 cases, 222,078 "
+    "controls). Among 12,309 gene\u2013cell estimates, 714 (5.8%) were nominally significant "
+    "(\u03bbGC = 1.033) and nine passed FDR. PRMT2, CMTM8 and SERPINB6 were nominal "
+    "only (q \u2265 0.27). Colocalization of 44 pairs gave PP.H4 \u2264 0.19 and PP.H1 = 0.13\u20130.75, "
+    "indicating no shared causal variant. In 62,579 cervical cells from four normal and six "
+    "ADC donors, regulatory T cells and exhausted CD8 T cells made up higher proportions of the T-cell compartment in ADC, yet donor-level "
+    "expression did not differ in the main analysis (all P \u2265 0.067). Virtual perturbation was dominated by technical "
+    "genes, leaving one interpretable network. We provide a calibrated resource and testable hypotheses, "
+    "not a causal claim; larger ADC cohorts and protein data are needed."
 )
 
 ABSTRACT_ZH = (
     "宫颈腺癌（ADC）是相对发病率上升、同期别生存更差的宫颈癌组织学亚型，其T细胞生物学仍不清楚。"
     "本文检验两个问题：特定免疫细胞类型中遗传预测的T细胞基因表达是否与ADC相关；被筛出的基因能否在ADC组织中检出。"
     "工具变量来自OneK1K单细胞eQTL资源（14种免疫细胞类型），结局为FinnGen R12的ADC（142例病例、222,078例对照）。"
-    "在12,309个基因\u2013细胞估计中，714个（5.8%）达到名义显著（\u03bbGC = 1.084），9个通过FDR，其中5个位于MHC区。"
-    "PRMT2、CMTM8与SERPINB6仅为名义显著（q \u2265 0.27）。28个基因\u2013细胞对的共定位分析给出PP.H4 \u2264 0.17、"
-    "PP.H1 = 0.79\u20130.92，说明表达信号与疾病信号并不共享同一因果变异。在来自4例正常与6例ADC供者的62,579个宫颈细胞中，"
-    "ADC的调节性T细胞与耗竭型CD8 T细胞比例升高，但三个基因的供者层面表达差异均不显著（P \u2265 0.067）。"
-    "虚拟扰动结果以解离相关基因与核糖体基因占主导，仅剩一个可解释的网络。本文提供一套经过校准、可完整复现的资源"
-    "和一份可检验的假设清单，而非因果结论；在临床使用之前仍需更大规模ADC队列与蛋白水平验证。"
+    "在12,309个基因\u2013细胞估计中，714个（5.8%）达到名义显著（\u03bbGC = 1.033），9个通过FDR。"
+    "PRMT2、CMTM8与SERPINB6仅为名义显著（q \u2265 0.27）。44个基因\u2013细胞对的共定位分析给出PP.H4 \u2264 0.19、"
+    "PP.H1 = 0.13\u20130.75，说明表达信号与疾病信号并不共享同一因果变异。"
+    "在来自4例正常与6例ADC供者的62,579个宫颈细胞中，ADC的调节性T细胞与耗竭型CD8 T细胞占T细胞区室的比例更高，"
+    "但主分析中三个基因的供者层面表达差异均不显著（P \u2265 0.067）。虚拟扰动结果以解离相关基因与核糖体基因占主导，"
+    "仅剩一个可解释的网络。本文提供一套经过校准、可完整复现的资源和一份可检验的假设清单，而非因果结论；"
+    "在临床使用之前仍需更大规模ADC队列与蛋白水平验证。"
 )
 
 KEYWORDS_EN = ("cervical adenocarcinoma; Mendelian randomization; colocalization; single-cell "
@@ -56,8 +55,8 @@ REFS = {
  "bray2024": "Bray, F.; Laversanne, M.; Sung, H.; Ferlay, J.; Siegel, R.L.; Soerjomataram, I.; Jemal, A. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J. Clin. 2024, 74, 229\u2013263.",
  "sung2021": "Sung, H.; Ferlay, J.; Siegel, R.L.; Laversanne, M.; Soerjomataram, I.; Jemal, A.; Bray, F. Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J. Clin. 2021, 71, 209\u2013249.",
  "guo2023": "Guo, C.; Qu, X.; Tang, X.; Song, Y.; Wang, J.; Hua, K.; Qiu, J. Spatiotemporally deciphering the mysterious mechanism of persistent HPV-induced malignant transition and immune remodelling from HPV-infected normal cervix, precancer to cervical cancer: Integrating single-cell RNA-sequencing and spatial transcriptome. Clin. Transl. Med. 2023, 13, e1219.",
- "peng2024": "Peng, X. et al. Single-cell profiling reveals the intratumor heterogeneity and immunosuppressive microenvironment in cervical adenocarcinoma. eLife 2024, 13, e97335.",
- "wei2025": "Wei et al. Single-cell and spatial transcriptomic profiling reveals distinct tumor microenvironment dynamics in cervical adenocarcinoma and squamous cell carcinoma. Commun. Biol. 2025, 8, https://doi.org/10.1038/s42003-025-09310-2.",
+ "peng2024": "Peng, Y.; Yang, J.; Ao, J.; Li, Y.; Shen, J.; He, X.; Tang, D.; Chu, C.; Liu, C.; Weng, L. Single-cell profiling reveals the intratumor heterogeneity and immunosuppressive microenvironment in cervical adenocarcinoma. eLife 2025, 13, RP97335.",
+ "wei2025": "Wu, Y.; Wei, B.; Wei, Z.; Wang, H.; Liu, Y.; Xu, D.; Li, X.; Guo, L.; Lu, H.; Shang, H. Single-cell and spatial transcriptomic profiling reveals distinct tumor microenvironment dynamics in cervical adenocarcinoma and squamous cell carcinoma. Commun. Biol. 2025, 9, 46.",
  "yazar2022": "Yazar, S. et al. Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease. Science 2022, 376, eabf3041.",
  "kurki2023": "Kurki, M.I. et al. FinnGen provides genetic insights from a well-phenotyped isolated population. Nature 2023, 613, 508\u2013518.",
  "kg2015": "The 1000 Genomes Project Consortium. A global reference for human genetic variation. Nature 2015, 526, 68\u201374.",
@@ -74,10 +73,16 @@ REFS = {
  "hafemeister2019": "Hafemeister, C.; Satija, R. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol. 2019, 20, 296.",
  "brink2017": "van den Brink, S.C. et al. Single-cell sequencing reveals dissociation-induced gene expression in tissue subpopulations. Nat. Methods 2017, 14, 935\u2013936.",
  "oflanagan2019": "O'Flanagan, C.H. et al. Dissociation of solid tumor tissues with cold active protease for single-cell RNA-seq minimizes conserved collagenase-associated stress responses. Genome Biol. 2019, 20, 210.",
- "li2024": "Li, N. et al. Integrative analysis of single-cell eQTL and genome-wide association data identifies immune-cell-specific genes for cervical cancer. Int. J. Cancer 2024, 155, 149\u2013158.",
+ "li2024": "Li, N.; Yi, H.; Sun, W.; Sundquist, J.; Sundquist, K.; Zhang, X.; Zheng, D.; Ji, J. Revealing genes associated with cervical cancer in distinct immune cells: A comprehensive Mendelian randomization analysis. Int. J. Cancer 2024, 155, 149\u2013158.",
  "klesh2022": "Kleshchevnikov, V. et al. Cell2location maps fine-grained cell types in spatial transcriptomics. Nat. Biotechnol. 2022, 40, 661\u2013671.",
  "osorio2022": "Osorio, D. et al. scTenifoldKnk: An efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network perturbation. Patterns 2022, 3, 100434.",
  "strobe2021": "Skrivankova, V.W. et al. Strengthening the reporting of observational studies in epidemiology using Mendelian randomization: The STROBE-MR statement. JAMA 2021, 326, 1614\u20131621.",
+ "li2025epi": "Li, S.; Liu, C.; Weng, L. Exploring cervical adenocarcinoma: Epidemiological insights, diagnostic and therapeutic challenges, and pathogenetic mechanisms. Cancer Med. 2025, 14, e70620.",
+ "guan2012": "Guan, P.; Howell-Jones, R.; Li, N.; Bruni, L.; de Sanjos\u00e9, S.; Franceschi, S.; Clifford, G.M. Human papillomavirus types in 115,789 HPV-positive women: A meta-analysis from cervical infection to cancer. Int. J. Cancer 2012, 131, 2349\u20132359.",
+ "chung2019": "Chung, H.C.; Ros, W.; Delord, J.P.; Perets, R.; Italiano, A.; Shapira-Frommer, R.; Manzuk, L.; Piha-Paul, S.A.; Xu, L.; Zeigenfuss, S.; et al. Efficacy and safety of pembrolizumab in previously treated advanced cervical cancer: Results from the phase II KEYNOTE-158 study. J. Clin. Oncol. 2019, 37, 1470\u20131478.",
+ "qiu2023": "Qiu, J.; Qu, X.; Wang, Y.; Guo, C.; Lv, B.; Jiang, Q.; Su, W.; Wang, L.; Hua, K. Single-cell landscape highlights heterogenous microenvironment, novel immune reaction patterns, potential biomarkers and unique therapeutic strategies of cervical squamous carcinoma, human papillomavirus-associated (HPVA) and non-HPVA adenocarcinoma. Adv. Sci. 2023, 10, e2204951.",
+ "scott1999": "Scott, F.L.; Hirst, C.E.; Sun, J.; Bird, C.H.; Bottomley, S.P.; Bird, P.I. The intracellular serpin proteinase inhibitor 6 is expressed in monocytes and granulocytes and is a potent inhibitor of the azurophilic granule protease, cathepsin G. Blood 1999, 93, 2089\u20132097.",
+ "bird1998": "Bird, C.H.; Sutton, V.R.; Sun, J.; Hirst, C.E.; Novak, A.; Kumar, S.; Trapani, J.A.; Bird, P.I. Selective regulation of apoptosis: The cytotoxic lymphocyte serpin proteinase inhibitor 9 protects against granzyme B-mediated apoptosis without perturbing the Fas cell death pathway. Mol. Cell. Biol. 1998, 18, 6387\u20136398.",
 }
 
 # ---------------------------------------------------------------- figure paths + captions
@@ -92,29 +97,25 @@ FIGS_EN = {
    "the bottom."),
 
  "fig2": (FIG_DIR + r"\Fig2.png",
-   "Figure 2. The Mendelian randomization screen is calibrated but underpowered. (A) Forest plot of the "
-   "21 largest gene\u2013cell estimates, ordered by odds ratio; filled marks denote nominal significance "
-   "(P < 0.05), grey marks non-significance. (B) Quantile\u2013quantile plot of the 12,309 observed P values "
-   "against the uniform expectation, with \u03bbGC = 1.084. (C) Nominal significance rate by cell type, with "
+   "Figure 2. The Mendelian randomization screen is calibrated but underpowered. (A) Forest plot of the nine false-discovery-rate (FDR) significant estimates and the three candidate genes across the T-cell and NK subsets (26 estimates), grouped by cell type; filled marks denote P < 0.05 and grey marks non-significance. (B) Quantile\u2013quantile plot of the 12,309 observed P values "
+   "against the uniform expectation, with \u03bbGC = 1.033. (C) Nominal significance rate by cell type, with "
    "the expected 5% line; only CD8 S100B T cells survived Bonferroni correction (p = 0.043)."),
  "fig3": (FIG_DIR + r"\Fig3.png",
-   "Figure 3. Loci nominated by MR do not colocalize with the ADC signal. (A\u2013C) Regional plots for "
+   "Figure 3. Candidate and FDR-nominated gene-cell pairs do not colocalize with the ADC signal. (A\u2013C) Regional plots for "
    "PRMT2 (CD4 effector memory), SERPINB6 (CD8 naive/central memory) and CMTM8 (CD4 effector memory): "
    "FinnGen R12 ADC association (top), OneK1K eQTL (middle) and gene models (bottom), on GRCh37 "
-   "coordinates. (D) Posterior probability of a shared causal variant (PP.H4) for all 28 gene\u2013cell "
-   "pairs; the dashed line marks the 0.8 threshold. APC, adenocarcinoma."),
+   "coordinates. (D) Posterior probability of a shared causal variant (PP.H4) for 30 selected gene\u2013cell pairs, comprising all nine FDR-significant pairs, all candidate pairs and the SERPINB9 paralogue controls with eQTL data; the dashed line marks the 0.8 threshold. The full set of 44 pairs is given in Table S4. APC, adenocarcinoma."),
  "fig4": (FIG_DIR + r"\Fig4.png",
    "Figure 4. Tissue-level checks in ten donors. (A) Donor-level composition of the T-cell compartment in "
-   "four normal and six ADC samples; each point is one donor. (B) Expression of the three candidate genes "
-   "across seven T-cell subsets (dot size, fraction of cells expressing; colour, scaled mean). "
-   "(C) Donor-level pseudobulk difference (\u0394, ADC minus normal) for each gene and subset; none of the "
-   "comparisons survived false-discovery-rate correction."),
+   "four normal and six ADC samples; each point is one donor. (B) Expression of the three candidate genes and two colocalization comparators, CFL2 and COL18A1 (five genes), across seven T-cell subsets (dot size, fraction of cells expressing; colour, scaled mean). "
+   "(C) Donor-level pseudobulk difference (\u0394, ADC minus normal) for eight genes, comprising the three candidates and five colocalization comparators (CFL2, COL18A1, SLC44A4, ATP6V1G2, HLA-G); in the main analysis only ATP6V1G2 reached P < 0.05 and none survived false-discovery-rate correction."),
  "fig5": (FIG_DIR + r"\Fig5.png",
    "Figure 5. Virtual perturbation is dominated by technical signal. (A) Composition of the ten strongest "
    "predicted targets of each network before masking, drawn horizontally with the number of technical genes "
    "at the right of each bar; four units are knockouts and one (CMTM8) is an overexpression. (B) Strongest "
-   "predicted targets that remain after masking these families; only the PRMT2 network in CD8 effector "
-   "memory T cells retains interpretable targets; U1–U5 label the five perturbation units defined in "
+   "predicted targets that remain after masking these families; orange, the two targets with annotated T-cell function "
+   "(GPR183 and EOMES) in the PRMT2 network of CD8 terminal-effector (CD8_ET) cells; grey, remaining genes without T-cell "
+   "annotation; U1–U5 label the five perturbation units defined in "
    "Section 2.9."),
 }
 
@@ -125,20 +126,20 @@ FIGS_ZH = {
    "(D) T细胞区室及七个亚群；共享谱系图例见图底部。"),
  "fig2": (FIG_DIR + r"\Fig2.png",
    "图2. 孟德尔随机化筛选经过校准但功效不足。(A) 按优势比排序的前21个基因\u2013细胞估计的森林图；实心标记为名义显著（P < 0.05），灰色为不显著。"
-   "(B) 12,309个观测P值与均匀期望的Q\u2013Q图，\u03bbGC = 1.084。(C) 各细胞类型的名义显著率，虚线为期望的5%；"
+   "(B) 12,309个观测P值与均匀期望的Q\u2013Q图，\u03bbGC = 1.033。(C) 各细胞类型的名义显著率，虚线为期望的5%；"
    "仅CD8 S100B T细胞通过Bonferroni校正（p = 0.043）。"),
  "fig3": (FIG_DIR + r"\Fig3.png",
-   "图3. MR筛出的位点与ADC信号不共定位。(A\u2013C) PRMT2（CD4效应记忆）、SERPINB6（CD8初始/中央记忆）与CMTM8（CD4效应记忆）的区域图："
-   "上为FinnGen R12 ADC关联，中为OneK1K eQTL，下为基因模型，坐标均为GRCh37。(D) 全部28个基因\u2013细胞对的共享因果变异后验概率（PP.H4），"
+   "图3. 候选与FDR筛出的基因–细胞对与ADC信号不共定位。(A\u2013C) PRMT2（CD4效应记忆）、SERPINB6（CD8初始/中央记忆）与CMTM8（CD4效应记忆）的区域图："
+   "上为FinnGen R12 ADC关联，中为OneK1K eQTL，下为基因模型，坐标均为GRCh37。(D) 选取的30个基因\u2013细胞对的共享因果变异后验概率（PP.H4），包括全部9个FDR显著对、全部候选对及SERPINB9旁系同源对照；完整44对见表S4。"
    "虚线为0.8阈值。"),
  "fig4": (FIG_DIR + r"\Fig4.png",
    "图4. 十例供者的组织层面核查。(A) 4例正常与6例ADC样本的供者层面T细胞区室组成，每点为一位供者。"
-   "(B) 三个候选基因在七个T细胞亚群的表达（点大小为表达细胞比例，颜色为标准化均值）。"
-   "(C) 各基因、各亚群的供者层面伪聚合差异（\u0394，ADC减正常）；所有比较均未通过FDR校正。"),
+   "(B) 三个候选基因与两个共定位比较基因CFL2、COL18A1（共5个）在七个T细胞亚群的表达（点大小为表达细胞比例，颜色为标准化均值）。"
+   "(C) 8个基因（三个候选与五个共定位比较基因CFL2、COL18A1、SLC44A4、ATP6V1G2、HLA-G）在各亚群的供者层面伪聚合差异（\u0394，ADC减正常）；主分析中仅ATP6V1G2达到P < 0.05，所有比较均未通过FDR校正。"),
  "fig5": (FIG_DIR + r"\Fig5.png",
    "图5. 虚拟扰动由技术信号主导。(A) 各网络前十个预测靶标在屏蔽前的组成，横向绘制，条形右侧标注技术基因数；"
    "5个单元中4个为敲除，1个（CMTM8）为过表达。(B) 屏蔽上述基因家族后仍保留的强预测靶标；"
-   "仅CD8效应记忆T细胞中的PRMT2网络保留了可解释的靶标；U1–U5为2.9节定义的五个扰动单元。"),
+   "橙色为CD8终末效应（CD8_ET）细胞中PRMT2网络内两个具T细胞功能注释的靶标（GPR183与EOMES）；灰色为其余无T细胞注释的基因；U1–U5为2.9节定义的五个扰动单元。"),
 }
 
 # ---------------------------------------------------------------- tables
@@ -149,7 +150,7 @@ TAB1_CAP = ("Table 1. Gene\u2013cell pairs passing false-discovery-rate correcti
 TAB1 = [
  ["Gene", "Cell type", "nSNP", "OR (95% CI)", "P", "q", "F"],
  ["GTF2H4", "Natural killer", "15", "0.26 (0.17\u20130.42)", "2.8 \u00d7 10\u22128", "3.4 \u00d7 10\u22124", "44.1"],
- ["CTD-2196E14.4", "CD8 effector memory", "4", "0.40 (0.27\u20130.58)", "2.6 \u00d7 10\u22126", "0.016", "117.7"],
+ ["CTD-2196E14.4", "CD8 effector (CD8_ET)", "4", "0.40 (0.27\u20130.58)", "2.6 \u00d7 10\u22126", "0.016", "117.7"],
  ["C6orf25", "Naive/immature B", "14", "0.50 (0.37\u20130.68)", "6.4 \u00d7 10\u22126", "0.019", "52.2"],
  ["FAM26F", "CD4 naive/central memory", "12", "2.12 (1.52\u20132.94)", "7.6 \u00d7 10\u22126", "0.019", "122.4"],
  ["POU5F1", "Natural killer", "16", "2.20 (1.56\u20133.10)", "7.6 \u00d7 10\u22126", "0.019", "72.8"],
@@ -162,8 +163,10 @@ TAB1_CAP_ZH = ("表1. 孟德尔随机化筛选中通过FDR校正（q < 0.05）�
                "OR为遗传预测表达每升高一个标准差对应的优势比；CI为置信区间；F为首阶段F统计量均值。")
 TAB1_ZH = TAB1
 
-TAB2_CAP = ("Table 2. Samples analysed. Cell numbers refer to the T-cell compartment used for the "
-            "pseudobulk comparison; the full atlas comprised 62,579 cells.")
+TAB2_CAP = ("Table 2. Samples analysed. GSE208653 contributed nine samples, of which five were used "
+            "here; GSE197461 contributed five adenocarcinoma samples, three HPV-positive and two "
+            "HPV-negative. Cell numbers refer to the T-cell compartment used for the pseudobulk "
+            "comparison; the full atlas comprised 62,579 cells.")
 TAB2 = [
  ["Sample", "Dataset", "Histology", "HPV", "T cells (n)", "Role"],
  ["GSM6360680", "GSE208653", "Normal cervix", "Negative", "3,104", "Control"],
@@ -174,18 +177,18 @@ TAB2 = [
  ["GSM5917940", "GSE197461", "Adenocarcinoma", "Positive", "1,669", "ADC"],
  ["GSM5917941", "GSE197461", "Adenocarcinoma", "Positive", "182", "ADC"],
  ["GSM5917942", "GSE197461", "Adenocarcinoma", "Positive", "295", "ADC"],
- ["GSM5917943", "GSE197461", "Adenocarcinoma", "Positive", "1,305", "ADC"],
- ["GSM5917944", "GSE197461", "Adenocarcinoma", "Positive", "1,854", "ADC"],
+ ["GSM5917943", "GSE197461", "Adenocarcinoma", "Negative", "1,305", "ADC"],
+ ["GSM5917944", "GSE197461", "Adenocarcinoma", "Negative", "1,854", "ADC"],
  ["GSM6360689", "GSE208654", "Normal cervix", "Positive", "\u2014", "Spatial"],
  ["GSM6360692", "GSE208654", "Adenocarcinoma", "Positive", "\u2014", "Spatial"],
 ]
-TAB2_CAP_ZH = ("表2. 纳入分析的样本。细胞数为用于伪聚合比较的T细胞区室；全图谱共62,579个细胞。")
+TAB2_CAP_ZH = ("表2. 纳入分析的样本。GSE208653共9例，本文选用其中5例；GSE197461的5例腺癌中3例HPV阳性、2例HPV阴性。细胞数为用于伪聚合比较的T细胞区室；全图谱共62,579个细胞。")
 TAB2_ZH = TAB2
 
 TAB3_CAP = ("Table 3. The three candidate genes across the three evidence layers. MR, Mendelian "
             "randomization (OR per standard deviation of predicted expression, nominal P and q); "
             "pseudobulk, donor-level Wilcoxon comparison (\u0394 = ADC minus normal, in log-normalised "
-            "units); coloc, PP.H4 from 28 gene\u2013cell pairs. No layer reached its own significance "
+            "units); coloc, PP.H4 from 44 gene\u2013cell pairs. No layer reached its own significance "
             "criterion.")
 TAB3 = [
  ["Gene", "Layer", "Cell type / subset", "Estimate", "P", "q / FDR / PP.H4"],
@@ -193,33 +196,34 @@ TAB3 = [
  ["PRMT2", "MR", "CD8 S100B", "OR 0.39 (0.23\u20130.68)", "7.6 \u00d7 10\u22124", "q 0.28"],
  ["PRMT2", "MR", "CD4 effector memory", "OR 0.50 (0.29\u20130.87)", "0.014", "q 0.69"],
  ["PRMT2", "Pseudobulk", "CD8 effector memory", "\u0394 \u22120.10", "0.35", "FDR 0.94"],
- ["PRMT2", "Coloc", "CD8 naive/central memory", "\u2014", "\u2014", "PP.H4 0.09"],
- ["PRMT2", "Coloc", "CD4 effector memory", "\u2014", "\u2014", "PP.H4 0.16"],
+ ["PRMT2", "Coloc", "CD8 naive/central memory", "\u2014", "\u2014", "PP.H4 0.07"],
+ ["PRMT2", "Coloc", "CD4 effector memory", "\u2014", "\u2014", "PP.H4 0.15"],
  ["CMTM8", "MR", "CD4 effector memory", "OR 2.65 (1.32\u20135.34)", "0.0063", "q 0.69"],
  ["CMTM8", "MR", "CD4 naive/central memory", "OR 1.66 (1.10\u20132.52)", "0.016", "q 0.70"],
  ["CMTM8", "MR", "CD8 naive/central memory", "OR 1.96 (1.11\u20133.44)", "0.020", "q 0.74"],
  ["CMTM8", "Pseudobulk", "Regulatory T cells", "\u0394 \u22120.08", "0.067", "FDR 0.90"],
- ["CMTM8", "Coloc", "CD4 effector memory", "\u2014", "\u2014", "PP.H4 0.14"],
+ ["CMTM8", "Coloc", "CD4 effector memory", "\u2014", "\u2014", "PP.H4 0.12"],
  ["SERPINB6", "MR", "Natural killer", "OR 0.45 (0.27\u20130.76)", "0.0031", "q 0.62"],
  ["SERPINB6", "MR", "CD4 effector memory", "OR 0.42 (0.19\u20130.91)", "0.029", "q 0.80"],
  ["SERPINB6", "MR", "CD8 S100B", "OR 4.60 (1.25\u201316.94)", "0.022", "q 0.76"],
  ["SERPINB6", "Pseudobulk", "CD8 effector T cells", "\u0394 \u22120.07", "0.067", "FDR 0.90"],
- ["SERPINB6", "Coloc", "CD8 naive/central memory", "\u2014", "\u2014", "PP.H4 0.15"],
+ ["SERPINB6", "Coloc", "CD8 naive/central memory", "\u2014", "\u2014", "PP.H4 0.12"],
 ]
 TAB3_CAP_ZH = ("表3. 三个候选基因在三个证据层面的结果。MR为孟德尔随机化（OR为遗传预测表达每标准差，附名义P与q）；"
-               "pseudobulk为供者层面Wilcoxon比较（\u0394 = ADC减正常，对数标准化单位）；coloc为28个基因\u2013细胞对的PP.H4。"
+               "pseudobulk为供者层面Wilcoxon比较（\u0394 = ADC减正常，对数标准化单位）；coloc为44个基因\u2013细胞对的PP.H4。"
                "没有任何一个层面达到其自身的显著标准。")
 TAB3_ZH = TAB3
 
 # ---------------------------------------------------------------- back matter
 BACK_EN = [
  ("Supplementary Materials",
-  "Table S1: STROBE-MR checklist. Table S2: all 12,309 gene\u2013cell MR estimates with instruments, "
-  "harmonisation class, F statistic and Steiger direction. Table S3: sensitivity analyses for the 1,053 "
-  "pairs with at least three instruments (MR-Egger, Cochran's Q, I\u00b2). Table S4: colocalization "
-  "parameters and PP.H0\u2013H4 for all 28 pairs. Table S5: donor-level expression statistics. Table S6: "
+  "Table S1: STROBE-MR checklist. Table S2: all 12,309 gene\u2013cell MR estimates with the instrument "
+  "set (single or multiple), F statistic, Steiger direction and allele-alignment category. Table S3: "
+  "sensitivity analyses for the 1,053 pairs submitted to MR-Egger (716 estimable after alignment; Cochran's Q, I\u00b2). Table S4: colocalization "
+  "parameters and PP.H0\u2013H4 for all 44 pairs. Table S5: donor-level expression statistics, with a doublet-excluded sensitivity. Table S6: "
   "nomenclature mapping between OneK1K cell types and the subsets used here. Table S7: per-sample "
-  "sequencing and quality-control metrics. Code and intermediate files: "
+  "sequencing and quality-control metrics, including predicted and excluded doublets. Table S8: the 12,438 "
+  "gene-cell estimates for the squamous endpoint (C3_CERVIX_SQUAM_EXALLC). Table S9: donor-by-subset T-cell counts and the >=10-cell threshold flag. Code and intermediate files: "
   "https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl, which contains every script for the "
   "adenocarcinoma endpoint and a note documenting the two lines that differ from the released "
   "perturbation build."),
@@ -256,8 +260,8 @@ BACK_EN = [
 BACK_ZH = [
  ("补充材料",
   "表S1：STROBE-MR清单。表S2：全部12,309个基因\u2013细胞MR估计及工具变量、等位基因对齐类别、F统计量与Steiger方向性。"
-  "表S3：工具变量≥3的1,053个基因\u2013细胞对的敏感性分析（MR-Egger、Cochran Q、I\u00b2）。表S4：28个共定位对的参数与PP.H0\u2013H4。"
-  "表S5：供者层面表达统计。表S6：OneK1K细胞类型与本文亚群命名对照。表S7：每样本测序与质控指标。"
+  "表S3：提交MR-Egger的1,053个基因\u2013细胞对的敏感性分析（对齐后716个可估计；Cochran Q、I\u00b2）。表S4：44个共定位对的参数与PP.H0\u2013H4。"
+  "表S5：供者层面表达统计，附去除双细胞的敏感性结果。表S6：OneK1K细胞类型与本文亚群命名对照。表S7：每样本测序与质控指标，含预测与去除的双细胞数。表S8：鳞癌终点（C3_CERVIX_SQUAM_EXALLC）的12,438个基因\u2013细胞估计。表S9：每供者每亚群T细胞数与≥10细胞阈值标记。"
   "代码与中间文件：https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl（腺癌全部脚本，含补丁版扰动程序及两行改动说明）。"),
  ("作者贡献",
   "研究构思：张勇；方法学：苗圣笛、欧晨宏；统计分析：苗圣笛；数据整理：欧晨宏、武金锌；初稿撰写：欧晨宏、苗圣笛；"
