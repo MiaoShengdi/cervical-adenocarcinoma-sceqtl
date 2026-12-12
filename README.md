@@ -40,7 +40,7 @@ Scripts are numbered in the order they were run inside each folder.
 
 ## Software
 
-R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.14.2, coloc 5.2.1,
+R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.26.0, coloc 5.2.1,
 TwoSampleMR 0.6.9, scTenifoldKnk 1.0.3 with the patch described in
 `05_perturbation/PATCH_scTenifoldKnk.md`, scTenifoldNet 1.4.3, clusterProfiler,
 ggplot2, patchwork) and Python 3.11 (pandas, openpyxl, python-docx) for stream
@@ -77,6 +77,15 @@ implements it are documented in `05_perturbation/PATCH_scTenifoldKnk.md`.
 Four units are knockouts (the target's outgoing edges are set to zero) and one
 is an overexpression (the same row is multiplied by three). Each network is
 built within a single group, so five units give ten networks.
+
+## Note on inferCNV
+
+The malignant-epithelium call used inferCNV 1.26.0 on the epithelial
+compartment with endothelial, fibroblast and smooth-muscle cells as three
+reference groups, scoring each cell's copy-number state (−2 to +2) and
+thresholding the summed score at 2,000 (Methods 2.6). That step was run
+interactively and its script was not archived with the other scripts; the
+`infercnv` object and its outputs are kept with the project archive.
 
 ## Contact
 

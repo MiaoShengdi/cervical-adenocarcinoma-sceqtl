@@ -104,8 +104,9 @@ ART = [
        "T细胞区室在Harmony嵌入（1–30维）上以0.2、0.4、0.6、0.8四个分辨率重聚类（Seurat 5 [{R:hao2024}]）；取0.4，因为它把七个亚群分开且不拆散Treg簇。" 
        "亚群按规范marker的平均表达指定：CD4（CD4）、CD8（CD8A、CD8B）、naive/central memory（CCR7、SELL、LRRN3）、CD4 effector" 
        "（KLRB1、GZMK、TNFSF13B）、CD8 effector（GNLY、NKG7）、CD8 S100B（S100B、IL7R、LTB）、Treg（FOXP3、IL2RA）、" 
-       "exhausted（PDCD1、LAG3、HAVCR2、CTLA4）。命名先依据这些marker构建的评分表，再用点图核对。恶性上皮用同一marker表指定：取ADC样本中" 
-       "呈去分化表型的上皮簇，并与GSE208653随附的组织学标签核对；未做拷贝数推断。"),
+       "exhausted（PDCD1、LAG3、HAVCR2、CTLA4）。命名先依据这些marker构建的评分表，再用点图核对。恶性上皮用inferCNV 1.26.0 "
+       "[{R:patel2014}]分离：在上皮区室上运行，以内皮、成纤维与平滑肌细胞为三个参考组；按相对参考均值的拷贝数状态"
+       "（−2、−1、0、+1、+2）给每个细胞计分并跨基因求和，分数超过2,000阈值的上皮簇标为恶性。该阈值在鳞癌同一流程基础上按本数据集调整。"),
 
  ("P", "保留解离相关基因：若在聚类前剔除，会使扰动分析要做的比较产生偏倚。比例按供者计算并作描述性比较，4比6不支持检验。" 
        "OneK1K细胞类型与本文七个亚群的对应见表S6；两套命名各自独立定义，对应是近似的，CD8效应记忆与S100B亚群的歧义最大。"),
@@ -142,7 +143,7 @@ ART = [
        "表达GNLY与NKG7的细胞按构造被置于早期。故轨迹仅置于图S1，作为描述性排序，任何下游检验都不使用其分支归属。"),
 
  ("H2", "2.11. 软件与可复现性"),
- ("P", "分析使用R 4.4.2（Seurat 5.1.0、Harmony 1.2.0、coloc 5.2.1、TwoSampleMR 0.6.9、scTenifoldKnk 1.0.3（改动见下）、scTenifoldNet 1.4.3）"
+ ("P", "分析使用R 4.4.2（Seurat 5.1.0、Harmony 1.2.0、inferCNV 1.26.0、coloc 5.2.1、TwoSampleMR 0.6.9、scTenifoldKnk 1.0.3（改动见下）、scTenifoldNet 1.4.3）"
        "与Python 3.11（流式解析2,100万行FinnGen文件）。补丁版scTenifoldKnk与发行版只差一个两行开关及其两个参数（ifko与expfold），用于把扰动方式"
        "由删除出边切换为放大出边。全部脚本与补丁说明存于https://github.com/MiaoShengdi/cervical-adenocarcinoma-sceqtl，以便复现共定位新旧数值的差异。"),
 

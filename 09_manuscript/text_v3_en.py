@@ -187,9 +187,12 @@ ART = [
        "(CD8A, CD8B), naive/central memory (CCR7, SELL, LRRN3), CD4 effector (KLRB1, GZMK, TNFSF13B), CD8 "
        "effector (GNLY, NKG7), CD8 S100B (S100B, IL7R, LTB), Treg (FOXP3, IL2RA) and exhausted (PDCD1, "
        "LAG3, HAVCR2, CTLA4). Clusters were named from a score table built on these markers and checked "
-       "against dot plots before naming. Malignant epithelium was assigned from the same marker table, "
-       "taking epithelial clusters that showed a dedifferentiated profile in the ADC samples together with "
-       "the histological label distributed with GSE208653; no copy-number inference was run."),
+       "against dot plots before naming. Malignant epithelium was separated with inferCNV 1.26.0 "
+       "[{R:patel2014}], run on the epithelial compartment with endothelial, fibroblast and smooth-muscle "
+       "cells as three reference groups; each cell received a score from its copy-number state relative to "
+       "the reference mean (−2, −1, 0, +1, +2), summed across genes, and epithelial clusters above a "
+       "score cut-off of 2,000 were labelled malignant. The cut-off was adjusted for this dataset relative "
+       "to the squamous-cell run of the same pipeline."),
 
  ("P", "Dissociation-associated genes were retained, since removing them before clustering would bias the "
        "comparison the perturbation analysis was designed to make. Proportions were computed per donor and "
@@ -261,7 +264,7 @@ ART = [
        "descriptive ordering, and no downstream test uses its branch assignments."),
 
  ("H2", "2.11. Software and reproducibility"),
- ("P", "Analyses used R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, coloc 5.2.1, TwoSampleMR "
+ ("P", "Analyses used R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.26.0, coloc 5.2.1, TwoSampleMR "
        "0.6.9, scTenifoldKnk 1.0.3 with the modification described below, scTenifoldNet 1.4.3) and "
        "Python 3.11 for stream parsing of the 21-million-row FinnGen file. The patched scTenifoldKnk "
        "build differs from the release by one two-line switch and the two arguments that drive it "

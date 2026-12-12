@@ -114,7 +114,8 @@ FIGS_EN = {
    "predicted targets of each network before masking, drawn horizontally with the number of technical genes "
    "at the right of each bar; four units are knockouts and one (CMTM8) is an overexpression. (B) Strongest "
    "predicted targets that remain after masking these families; only the PRMT2 network in CD8 effector "
-   "memory T cells retains interpretable targets."),
+   "memory T cells retains interpretable targets; U1–U5 label the five perturbation units defined in "
+   "Section 2.9."),
 }
 
 FIGS_ZH = {
@@ -137,7 +138,7 @@ FIGS_ZH = {
  "fig5": (FIG_DIR + r"\Fig5.png",
    "图5. 虚拟扰动由技术信号主导。(A) 各网络前十个预测靶标在屏蔽前的组成，横向绘制，条形右侧标注技术基因数；"
    "5个单元中4个为敲除，1个（CMTM8）为过表达。(B) 屏蔽上述基因家族后仍保留的强预测靶标；"
-   "仅CD8效应记忆T细胞中的PRMT2网络保留了可解释的靶标。"),
+   "仅CD8效应记忆T细胞中的PRMT2网络保留了可解释的靶标；U1–U5为2.9节定义的五个扰动单元。"),
 }
 
 # ---------------------------------------------------------------- tables
@@ -229,8 +230,10 @@ BACK_EN = [
   "contributed equally and share first authorship. All authors have read and agreed to the published "
   "version of the manuscript."),
  ("Funding",
-  "This work was supported by the Hunan Provincial Innovation and Training Program for College Students "
-  "(grant no. S202610542471)."),
+  "This research was funded by the Hunan Provincial College Students' Innovation Training Program "
+  "(grant numbers S202610542471 and S202510542421), the Hunan Provincial Natural Science Foundation of "
+  "China (grant number 2026JJ81871) and the Natural Science Foundation of Changsha (grant number "
+  "kq2502172)."),
  ("Institutional Review Board Statement",
   "Not applicable. This study used only publicly available, de-identified data; ethical approval and "
   "informed consent were obtained by the investigators of the original studies (GSE208653, GSE208654, "
@@ -261,7 +264,8 @@ BACK_ZH = [
   "审阅与修订：郭洁、张勇；可视化：苗圣笛；指导：张勇；经费获取：张勇。欧晨宏与苗圣笛同等贡献，共同第一作者。"
   "全体作者已阅读并同意发表版本。"),
  ("基金",
-  "本研究由湖南省大学生创新训练计划（项目编号S202610542471）资助。"),
+  "本研究由湖南省大学生创新训练计划（项目编号S202610542471、S202510542421）、湖南省自然科学基金（项目编号2026JJ81871）"
+  "与长沙市自然科学基金（项目编号kq2502172）资助。"),
  ("伦理审查声明",
   "不适用。本研究仅使用公开、去标识化数据；伦理批准与知情同意由原始研究（GSE208653、GSE208654、GSE197461、OneK1K与FinnGen）的研究者取得。"),
  ("知情同意声明",
