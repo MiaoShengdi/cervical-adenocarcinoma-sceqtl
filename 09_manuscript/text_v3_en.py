@@ -59,129 +59,209 @@ ART = [
        "estimate the effect of genetically predicted expression on ADC risk and to test whether expression "
        "and disease signals share a causal variant. The tissue stream used public single-cell and spatial "
        "transcriptomes to ask whether the nominated genes behave differently in ADC. No participants were "
-       "recruited and no experiments were performed. Reporting follows STROBE-MR [{R:strobe2021}] (Table "
-       "S1); trajectory inference and virtual perturbation are exploratory."),
+       "recruited, no experiments were performed, and only de-identified public data were re-analysed; "
+       "ethical approval and informed consent were obtained by the investigators of the original studies. "
+       "Reporting follows STROBE-MR [{R:strobe2021}] (Table S1); trajectory inference and virtual "
+       "perturbation are exploratory."),
+
+ ("P", "The screen was organised as three sequential filters, and the decision rule for each was fixed "
+       "before the analysis. A gene\u2013cell estimate entered the candidate list if it reached nominal "
+       "P < 0.05 in at least one of the seven T-cell or NK subsets and the gene had an annotated function in "
+       "T-cell biology; the list was then taken to colocalization, where a pair was accepted only at "
+       "PP.H4 \u2265 0.8; and a candidate was counted as supported in tissue only if the donor-level "
+       "comparison reached a false-discovery rate (FDR) below 0.05 with a direction concordant with the MR "
+       "estimate. The thresholds are stated so that the reader can see where the screen was allowed to "
+       "fail. None was changed after the results were known, and no gene was added or removed on the basis "
+       "of biological plausibility alone."),
 
  ("H2", "2.2. Exposure: cell-type-specific eQTL instruments"),
  ("P", "Instruments came from OneK1K, a single-cell eQTL catalogue derived from 982 donors of European "
        "ancestry in which 14 immune cell types were tested separately [{R:yazar2022}]. For each gene\u2013cell "
-       "pair we selected variants with P < 5 \u00d7 10\u22126 within \u00b1 1 Mb of the gene body, clumped at r\u00b2 < "
-       "0.01, and kept only pairs whose instruments all had F > 10. This gave 19,033 variants forming "
-       "11,576 gene\u2013cell exposures; the seven T-cell and NK subsets are the focus here, and the non-T "
-       "subsets are reported for completeness. Median first-stage F was 40.2 (IQR 27.3\u201374.9), the "
-       "minimum was 21.1, and median R\u00b2 was 3.94% (10th\u201390th percentile 2.30\u201313.2%). Allele "
-       "frequencies and effect alleles were taken from the OneK1K tables, in which \u03b2 refers to allele A1."),
+       "pair we selected variants with P < 5 \u00d7 10\u22126 within \u00b1 1 Mb of the gene body and clumped them at "
+       "r\u00b2 < 0.01, retaining one index variant per linkage-disequilibrium block; pairs were kept only when "
+       "every instrument had F > 10. Clumping was run within each cell type, so the same variant could "
+       "instrument the same gene in more than one subset. This is intended: the question is whether "
+       "expression in a particular cell type matters, and collapsing the subsets would answer a different "
+       "one."),
+
+ ("P", "This gave 19,033 variants forming 11,576 gene\u2013cell exposures. First-stage F was taken from the "
+       "OneK1K tables and converted to the variance explained as R\u00b2 = F/(F + n \u2212 2) with n = 982, so the "
+       "F > 10 threshold corresponds to about 1% of expression variance. Median F was 40.2 (IQR "
+       "27.3\u201374.9), the minimum was 21.1, and median R\u00b2 was 3.94% (10th\u201390th percentile 2.30\u201313.2%). "
+       "Allele frequencies and effect alleles were taken from the OneK1K tables, in which \u03b2 refers to "
+       "allele A1. The seven T and NK subsets are the primary set because the paper is about T-cell biology; "
+       "the remaining myeloid, B and stromal subsets were carried through the same pipeline and are reported "
+       "in Table S2 as a comparator rather than as a second hypothesis set."),
 
  ("H2", "2.3. Outcome: cervical adenocarcinoma in FinnGen"),
  ("P", "The outcome was FinnGen release 12 endpoint C3_CERVIX_ADENO_EXALLC, 142 cases and 222,078 controls "
-       "of Finnish ancestry [{R:kurki2023}]. The endpoint is defined by ICD-coded diagnoses and causes of "
-       "death and therefore carries some misclassification; it was used as distributed. Summary statistics "
-       "were on GRCh38. The exposure and outcome samples do not overlap, so no overlap correction was "
-       "needed. Genomic inflation was described rather than corrected (\u03bbGC = median \u03c7\u00b2/0.4549)."),
+       "of Finnish ancestry [{R:kurki2023}]. The endpoint aggregates hospital discharge diagnoses and causes "
+       "of death, so it mixes prevalent and incident tumours and cannot separate screening-detected from "
+       "symptom-detected disease; it was used as distributed. No restriction was placed on age, calendar "
+       "year or HPV status, because HPV status is not released at the individual level. Summary statistics "
+       "were on GRCh38 and were generated with the standard FinnGen pipeline. The exposure and outcome "
+       "samples do not overlap, so no overlap correction was needed. Genomic inflation was described rather "
+       "than corrected (\u03bbGC = median \u03c7\u00b2/0.4549)."),
+
+ ("P", "Power was calculated for a two-sided test at \u03b1 = 0.05 with the observed case fraction "
+       "(142/222,220) and the observed instrument R\u00b2. At the median R\u00b2 of 3.9% the detectable odds ratio "
+       "was about 1.8, and at the upper decile of instrument strength (13.2%) about 1.4. These numbers set "
+       "the interpretation rather than the design: the screen was sized by the endpoint that exists, not by "
+       "the effect one would wish to detect."),
 
  ("H2", "2.4. Harmonisation and Mendelian randomization"),
- ("P", "Variants were matched by rsID after checking that identifiers were unique within each file. Alleles "
-       "were aligned manually rather than by position, allowing direct matches, swaps and strand flips; "
-       "17,561 variant\u2013exposure pairs were retained and 297 palindromic or otherwise ambiguous variants "
-       "were discarded. These pairs produced 12,309 gene\u2013cell estimates (10,268 with a single instrument, "
-       "2,041 with two or more). Effects were estimated as Wald ratios or by inverse-variance weighting. "
-       "Direction was checked with Steiger's test [{R:hemani2017}] and is reported per estimate in Table "
-       "S2 rather than used as a filter, because filtering on direction in a low-power setting removes "
-       "estimates asymmetrically."),
+ ("P", "Variants were matched by rsID after checking that identifiers were unique within each file, and "
+       "alleles were aligned manually rather than by position. Three classes were recognised: a direct "
+       "match, in which the effect allele was the same in both files; a swap, in which the alleles were "
+       "reversed and the outcome \u03b2 was multiplied by \u22121; and a strand flip, in which the alleles were "
+       "complemented and the frequency replaced by 1 \u2212 f. Palindromic variants in the intermediate "
+       "frequency range cannot be oriented unambiguously and were removed, as were variants whose alleles "
+       "did not match either file; 17,561 variant\u2013exposure pairs were retained and 297 (1.7%) were "
+       "discarded. These pairs produced 12,309 gene\u2013cell estimates, 10,268 with a single instrument and "
+       "2,041 with two or more."),
+
+ ("P", "Single-instrument exposures were estimated as the Wald ratio, \u03b2MR = \u03b2Y/\u03b2X, with the standard error "
+       "propagated by the delta method from the exposure effect, the outcome effect and both standard "
+       "errors; multi-instrument exposures used inverse-variance weighting with weights 1/se\u00b2. Heterogeneity "
+       "was quantified by Cochran's Q on k \u2212 1 degrees of freedom and by I\u00b2 = max(0, (Q \u2212 df)/Q), and "
+       "MR-Egger regression [{R:bowden2015}] extended the weighted regression \u03b2Y = \u03b2\u2080 + \u03b2\u2081\u03b2X and tested "
+       "the intercept against zero. Direction was checked with Steiger's test [{R:hemani2017}], which "
+       "compares the variance in expression explained by the instrument (r\u00b2 = Z\u00b2/(Z\u00b2 + N), N = 982) with "
+       "the variance in disease explained by the same instrument. Direction is reported per estimate in "
+       "Table S2 rather than used as a filter, because filtering on direction in a low-power setting removes "
+       "estimates asymmetrically and biases the surviving set towards strong instruments."),
 
  ("P", "Sensitivity analyses were restricted to the 1,053 estimates with at least three instruments, for "
-       "which MR-Egger regression [{R:bowden2015}] and Cochran's Q were computed (Table S3). Weighted-median "
-       "estimation [{R:bowden2016}] was not used as a primary method because most exposures had two "
-       "instruments or fewer. Given the low power, pleiotropy statistics are interpreted descriptively. "
-       "Multiple testing was controlled by Benjamini\u2013Hochberg [{R:benjamini1995}] across all 12,309 "
-       "estimates. Analyses used TwoSampleMR [{R:hemani2018}] in R 4.4.2."),
+       "which Egger and Q are defined (Table S3). Weighted-median estimation [{R:bowden2016}] was not used "
+       "as a primary method because most exposures had two instruments or fewer and the estimator is "
+       "unstable below three. Given the low power, pleiotropy statistics are interpreted descriptively "
+       "rather than as tests of validity. Multiple testing was controlled by Benjamini\u2013Hochberg "
+       "[{R:benjamini1995}] across all 12,309 estimates, and the nominal rate was compared with the 5% "
+       "expectation by cell type. Analyses used TwoSampleMR [{R:hemani2018}] in R 4.4.2."),
 
  ("H2", "2.5. Colocalization"),
  ("P", "For each nominated pair we asked whether the expression and disease signals share a causal "
-       "variant, using the approach of Giambartolomei et al. [{R:giamba2014}] in coloc 5.2.1. The tested "
-       "region was the lead eQTL \u00b1 50 kb, with variants matched by rsID, alleles aligned as above and "
-       "ambiguous variants removed. Both datasets were quantitative; the eQTL dataset used N = 982, the "
-       "GWAS dataset N = 222,220 with s = 142/222,220, and minor allele frequencies came from OneK1K. "
-       "Default priors were used (p1 = p2 = 1 \u00d7 10\u22124, p12 = 1 \u00d7 10\u22125) and PP.H4 \u2265 0.8 was "
-       "pre-specified as the threshold for a shared variant."),
+       "variant, using the approach of Giambartolomei et al. [{R:giamba2014}] in coloc 5.2.1. The model "
+       "enumerates four hypotheses: no association with either trait (H0), association with expression "
+       "only (H1), with disease only (H2), with both through different variants (H3), and with both through "
+       "one shared variant (H4). For each variant an approximate Bayes factor is computed from its effect "
+       "and standard error, the posteriors are obtained by summing over variants with the priors p1, p2 and "
+       "p12, and PP.H4 is the posterior of H4. Two inputs determine whether the calculation is meaningful: "
+       "s, the proportion of cases in the disease study, and the allele frequencies, which enter the "
+       "variance of the likelihood. Both were supplied explicitly here, together with the sample sizes of "
+       "the two traits."),
+
+ ("P", "The tested region was the lead eQTL \u00b1 50 kb, with variants matched by rsID, alleles aligned as "
+       "above and ambiguous variants removed. Both datasets were quantitative; the eQTL dataset used "
+       "N = 982, the GWAS dataset N = 222,220 with s = 142/222,220 (0.000639), and minor allele frequencies "
+       "came from OneK1K rather than from the GWAS, so that the two likelihoods describe the same variants. "
+       "Default priors were used (p1 = p2 = 1 \u00d7 10\u22124, p12 = 1 \u00d7 10\u22125) and PP.H4 \u2265 0.8 was pre-specified as "
+       "the threshold for a shared variant; the priors are not tuned to the result and PP.H1\u2013H3 are "
+       "reported alongside PP.H4 in Table S4."),
 
  ("P", "This analysis supersedes an earlier version in which s was left at its default and regions were "
        "defined by genomic position rather than by rsID. That combination admitted variants from the wrong "
        "build and assigned the case fraction incorrectly, inflating PP.H4 to 0.56\u20130.67; after correction "
        "the same pairs gave PP.H4 \u2264 0.17. Both versions are listed in Table S4 and only corrected values "
        "are used in the text. A multiple-causal-variant extension [{R:wallace2021}] was not applied, because "
-       "each region contained at most one credible eQTL signal."),
+       "each region contained at most one credible eQTL signal and the disease side carried no signal to "
+       "fine-map."),
 
  ("H2", "2.6. Single-cell RNA sequencing"),
  ("P", "GSE208653 contributed nine samples spanning normal cervix, high-grade squamous intraepithelial "
        "lesion and HPV-positive cancer, including one ADC [{R:guo2023}]; GSE197461 contributed five ADC "
        "samples. Together these gave ten donors, four normal (two HPV-negative, two HPV-positive) and six "
-       "ADC. After per-sample quality control on library size and mitochondrial content and doublet removal "
-       "with scDblFinder, 62,579 cells were retained, of which 24,473 were T cells (Table S7). Counts were "
-       "normalised by regularised negative binomial regression [{R:hafemeister2019}], integrated with "
-       "Harmony [{R:korsunsky2019}] and clustered in Seurat 5 [{R:hao2024}]. Malignant epithelium was "
-       "separated from normal epithelium by inferCNV with immune cells as reference and a CNV score cut-off "
-       "of 2,000 [{R:patel2014}]. T cells were annotated into seven subsets (CD4 memory, Treg, CD8 effector, "
-       "CD8 effector memory, CD8 naive/central memory, CD8 cytotoxic, CD8 exhausted); the mapping to OneK1K "
-       "cell types is given in Table S6."),
+       "ADC. The count matrices distributed with the datasets were read with Read10X, genes were required in "
+       "at least three cells, and cells were required to express at least 100 genes. Cells were then kept if "
+       "they expressed more than 50 genes and less than 15% mitochondrial reads; 62,579 cells survived, of "
+       "which 24,473 were T cells (Table S7). Doublets were not removed, because the raw droplet files are "
+       "not distributed with the processed matrices, and the ambient-RNA correction that would normally "
+       "accompany them was therefore also unavailable."),
+
+ ("P", "Counts were log-normalised with a scale factor of 10,000, 2,000 variable genes were selected by the "
+       "vst method, the data were scaled and reduced to 30 principal components, and samples were integrated "
+       "with Harmony on the sample identifier [{R:korsunsky2019}]. The T-cell compartment was re-clustered on "
+       "the Harmony embedding (dimensions 1\u201330) at resolutions 0.2, 0.4, 0.6 and 0.8 in Seurat 5 "
+       "[{R:hao2024}]; resolution 0.4 was used because it separated the seven subsets without splitting the "
+       "Treg cluster. Subsets were assigned from the average expression of canonical markers: CD4 (CD4), CD8 "
+       "(CD8A, CD8B), naive/central memory (CCR7, SELL, LRRN3), CD4 effector (KLRB1, GZMK, TNFSF13B), CD8 "
+       "effector (GNLY, NKG7), CD8 S100B (S100B, IL7R, LTB), Treg (FOXP3, IL2RA) and exhausted (PDCD1, "
+       "LAG3, HAVCR2, CTLA4). Clusters were named from a score table built on these markers and checked "
+       "against dot plots before naming. Malignant epithelium was assigned from the same marker table, "
+       "taking epithelial clusters that showed a dedifferentiated profile in the ADC samples together with "
+       "the histological label distributed with GSE208653; no copy-number inference was run."),
+
+ ("P", "Dissociation-associated genes were retained, since removing them before clustering would bias the "
+       "comparison the perturbation analysis was designed to make. Proportions were computed per donor and "
+       "compared descriptively, because four versus six donors do not support a test. The mapping between "
+       "the OneK1K cell types and the seven subsets used here is given in Table S6; it is approximate "
+       "because the two schemes were defined independently, and the ambiguity is largest for the CD8 "
+       "effector-memory and S100B subsets."),
 
  ("TAB", "tab2"),
-
- ("P", "Ambient RNA was not corrected, because raw droplet files are not distributed with either dataset; "
-       "this matters for the perturbation results and is discussed below. Dissociation-associated genes were "
-       "retained, since removing them before clustering would bias the comparison the perturbation analysis "
-       "was designed to make. Proportions were computed per donor and compared descriptively, because four "
-       "versus six donors do not support a test."),
 
  ("H2", "2.7. Pseudobulk expression comparison"),
  ("P", "Cell-level tests in single-cell data are anti-conservative, because cells from one donor are not "
        "independent. Expression was therefore aggregated to the donor: for each gene and subset, the mean "
        "log-normalised expression across a donor's cells was one observation, giving four normal and six "
-       "ADC values. Groups were compared with a two-sided Wilcoxon rank-sum test, \u0394 (ADC minus normal) "
-       "was reported as an effect size, and P values were corrected across genes and subsets. The smallest "
-       "attainable exact P is about 0.01 and power to detect a two-fold change is low, so the analysis is a "
-       "check on direction and magnitude rather than a test of significance."),
+       "ADC values. Groups were compared with a two-sided Wilcoxon rank-sum test, exact where the sample "
+       "sizes allowed, \u0394 (ADC minus normal) was reported as an effect size, and P values were corrected "
+       "across genes and subsets by Benjamini\u2013Hochberg. No mixed model was fitted: with ten donors a "
+       "variance-component estimate would be dominated by the prior, and the resulting test would be less "
+       "informative than the rank test it replaced. The smallest attainable exact P is about 0.01 and power "
+       "to detect a two-fold change is low, so the analysis is a check on direction and magnitude rather "
+       "than a test of significance."),
 
  ("H2", "2.8. Spatial transcriptomics"),
  ("P", "GSE208654 provides Visium sections matched to the single-cell cohort. One HPV-positive normal "
        "cervix (GSM6360689, 1,052 spots) and one ADC (GSM6360692, 1,580 spots) were analysed. Spot "
        "abundances were taken from the cell2location deconvolution distributed with the dataset "
-       "[{R:klesh2022}], collapsed from ten lineages to six (T cells, epithelium, malignant epithelium, "
-       "stroma, vascular, other immune) and normalised within each spot. Proportions were drawn as pies on "
-       "the matched H&E image with a shared legend. Group-level inference was not attempted, because one "
+       "[{R:klesh2022}] and collapsed from ten lineages to six by summing the corresponding columns: T and "
+       "NK cells were kept together, malignant and normal epithelium were kept apart, fibroblasts and "
+       "smooth muscle were summed into stroma, endothelial cells formed the vascular group, and neutrophils, "
+       "mast cells, B/plasma cells and macrophages formed other immune. Each spot was drawn as a pie of "
+       "fixed radius on the registered H&E image, and a single legend was shared by the two sections so "
+       "that the colours can be compared directly. Group-level inference was not attempted, because one "
        "section per group cannot separate biology from section-to-section variation."),
 
  ("H2", "2.9. Virtual perturbation"),
- ("P", "Perturbation was simulated with scTenifoldKnk 1.0.3 [{R:osorio2022}], patched to add an overexpression "
-       "mode. For each subset and each group separately, the target gene was added to the 10,000 most "
-       "variable genes (vst); cells were filtered at 1,000 counts and 10% mitochondrial reads, and a network "
-       "was reconstructed from ten principal-component-regression networks of 500 cells each (q = 0.90, "
-       "three components), combined by CANDECOMP/PARAFAC decomposition (K = 3). The adjacency matrix was "
-       "made strictly directed (lambda = 0) and transposed so that rows denote source genes, and was then "
-       "perturbed in one of two ways. In knockout mode the whole outgoing row of the target was set to zero, "
-       "so the gene can no longer act on any downstream gene. In overexpression mode the same row was "
-       "multiplied by three, so the gene becomes a stronger source while its own inputs are untouched. "
+ ("P", "Perturbation was simulated with scTenifoldKnk 1.0.3 [{R:osorio2022}], patched to add an "
+       "overexpression mode. For each subset and each group separately, the target gene was added to the "
+       "10,000 most variable genes (vst); cells were filtered at 1,000 counts and 10% mitochondrial reads, "
+       "and a network was reconstructed from ten principal-component-regression networks of 500 cells each "
+       "(q = 0.90, three components), combined by CANDECOMP/PARAFAC decomposition (K = 3). The adjacency "
+       "matrix was made strictly directed (lambda = 0) and transposed so that rows denote source genes, and "
+       "was then perturbed in one of two ways. In knockout mode the whole outgoing row of the target was set "
+       "to zero, so the gene can no longer act on any downstream gene. In overexpression mode the same row "
+       "was multiplied by three, so the gene becomes a stronger source while its own inputs are untouched. "
        "Manifold alignment (d = 2) between the wild-type and the perturbed matrix, followed by dRegulation, "
        "gave one Z score and one chi-square P value per gene; genes were ranked by |Z| and adjusted with "
-       "Benjamini\u2013Hochberg."),
+       "Benjamini\u2013Hochberg within each network. The two modes change the same row in opposite directions, "
+       "so a downstream gene that responds to both indicates a dependency on the node rather than on the "
+       "direction of the manipulation."),
+
  ("P", "Four units used knockout (PRMT2 in CD4 memory, CD8 effector-memory and CD8 cytotoxic cells, "
        "SERPINB6 in CD8 cytotoxic cells) and one used overexpression (CMTM8 in CD4 memory cells, fold 3). "
        "The fold was set to three because CMTM8 is detected in only 15% of CD4 memory cells and weaker "
        "scaling did not create a node. Because every network was built within a single group, the five units "
-       "yielded ten networks; the comparison is therefore between "
-       "group-specific networks and their dependence on the same node, not between a simulated phenotype and "
-       "a wild type. Because dissociation, mitochondrial, ribosomal and immunoglobulin genes dominate such "
-       "networks in tissue-derived data [{R:brink2017,oflanagan2019}], ranking was repeated after masking "
-       "these four families, and both versions are reported. The procedure has no experimental counterpart "
-       "here and is exploratory."),
+       "yielded ten networks; the comparison is therefore between group-specific networks and their "
+       "dependence on the same node, not between a simulated phenotype and a wild type. The PRMT2 network in "
+       "control CD4 memory cells retained only two genes after network construction and is shown for "
+       "completeness rather than interpreted. Because dissociation, mitochondrial, ribosomal and "
+       "immunoglobulin genes dominate such networks in tissue-derived data [{R:brink2017,oflanagan2019}], "
+       "ranking was repeated after masking these four families, defined by the regular expressions "
+       "HSP|DNAJ, MT-, RP[SL] and IG[HKL], and both versions are reported. The procedure has no experimental "
+       "counterpart here and is exploratory."),
 
  ("H2", "2.10. Trajectory analysis"),
- ("P", "A pseudotime trajectory was fitted to the CD8 compartment with DDRTree, rooted at the cell with the "
-       "highest effector score. Because the root is marker-defined, the ordering partly reproduces the input "
-       "annotation; the trajectory is therefore reported in Figure S1 only, as a descriptive ordering."),
+ ("P", "A pseudotime trajectory was fitted to the CD8 compartment with DDRTree on the "
+       "Harmony-corrected embedding, rooted at the cell with the highest effector score. Because the root is "
+       "marker-defined, the ordering partly reproduces the input annotation: cells that express GNLY and "
+       "NKG7 are placed early by construction. The trajectory is therefore reported in Figure S1 only, as a "
+       "descriptive ordering, and no downstream test uses its branch assignments."),
 
  ("H2", "2.11. Software and reproducibility"),
- ("P", "Analyses used R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.14.2, coloc 5.2.1, TwoSampleMR "
+ ("P", "Analyses used R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, coloc 5.2.1, TwoSampleMR "
        "0.6.9, scTenifoldKnk 1.0.3 with the modification described below, scTenifoldNet 1.4.3) and "
        "Python 3.11 for stream parsing of the 21-million-row FinnGen file. The patched scTenifoldKnk "
        "build differs from the release by one two-line switch and the two arguments that drive it "
@@ -192,17 +272,17 @@ ART = [
  ("H1", "3. Results"),
 
  ("H2", "3.1. A single-cell and spatial map of the ADC T-cell compartment"),
- ("P", "The atlas contained 62,579 cells from ten donors, with 24,473 T cells (Figure 1B). T cells formed a "
+ ("P", "The atlas contained 62,579 cells from ten donors, with 24,473 T cells (Figure 1A). T cells formed a "
        "larger share of ADC than of normal cells (42.0% versus 37.6%), and the compartment was reorganised: "
        "Tregs rose from 6.9% to 17.9% of T cells and CD8 exhausted cells from 0.2% to 8.4%, while CD8 "
-       "effector and effector-memory fractions fell (Figure 1E, Figure 4A). The direction matches that "
+       "effector and effector-memory fractions fell (Figure 1D, Figure 4A). The direction matches that "
        "reported for ADC elsewhere [{R:peng2024}], although absolute fractions differ between cohorts and "
        "annotation schemes."),
 
  ("P", "The spatial sections added a tissue-level view. In the ADC section, T cells accounted for 39.9% of "
        "spot composition, stroma 26.0%, epithelium 17.7%, malignant epithelium 5.5%, other immune cells "
        "4.0% and vascular cells 2.0%; the normal section gave 33.4%, 4.7%, 26.9%, 0%, 1.0% and 32.1% "
-       "(Figure 1C,D). The ADC section was thus T-cell- and stroma-rich with little normal epithelium, "
+       "(Figure 1B,C). The ADC section was thus T-cell- and stroma-rich with little normal epithelium, "
        "whereas the normal section was dominated by epithelium and vessels; with one section per group "
        "these values describe two slides, not two populations."),
 

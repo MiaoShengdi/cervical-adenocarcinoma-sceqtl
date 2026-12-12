@@ -85,12 +85,12 @@ FIG_DIR = r"E:\宫颈腺癌sceqtl\图片_MDPI重绘\03_figures\article_v2"
 
 FIGS_EN = {
  "fig1": (FIG_DIR + r"\Fig1.png",
-   "Figure 1. Study design and the cervical single-cell and spatial atlas. (A) Analytical pipeline, from "
-   "cell-type-specific instruments to tissue-level checks, with the number of units retained at each step. "
-   "(B) UMAP of 62,579 cells from four normal and six adenocarcinoma (ADC) donors, split by group and "
-   "coloured by lineage. (C,D) H&E sections of one HPV-positive normal cervix (GSM6360689) and one ADC "
-   "(GSM6360692), with each Visium spot drawn as a pie of six collapsed lineages. (E) T-cell compartment "
-   "with seven subsets; the shared lineage legend is at the bottom."),
+   "Figure 1. The cervical single-cell and spatial atlas. (A) UMAP of 62,579 cells from four normal and "
+   "six adenocarcinoma (ADC) donors, split by group and coloured by lineage. (B,C) H&E sections of one "
+   "HPV-positive normal cervix (GSM6360689) and one ADC (GSM6360692), with each Visium spot drawn as a pie "
+   "of six collapsed lineages. (D) T-cell compartment with seven subsets; the shared lineage legend is at "
+   "the bottom."),
+
  "fig2": (FIG_DIR + r"\Fig2.png",
    "Figure 2. The Mendelian randomization screen is calibrated but underpowered. (A) Forest plot of the "
    "21 largest gene\u2013cell estimates, ordered by odds ratio; filled marks denote nominal significance "
@@ -110,19 +110,18 @@ FIGS_EN = {
    "(C) Donor-level pseudobulk difference (\u0394, ADC minus normal) for each gene and subset; none of the "
    "comparisons survived false-discovery-rate correction."),
  "fig5": (FIG_DIR + r"\Fig5.png",
-   "Figure 5. Virtual perturbation is dominated by technical signal. (A) Fraction of dissociation-, "
-   "mitochondrial-, ribosomal- and immunoglobulin-related genes among the ten strongest predicted targets "
-   "of each network, before masking; four units are knockouts and one (CMTM8) is an overexpression. "
-   "(B) Strongest predicted targets that remain after masking these "
-   "families; only the PRMT2 network in CD8 effector memory T cells retains interpretable targets."),
+   "Figure 5. Virtual perturbation is dominated by technical signal. (A) Composition of the ten strongest "
+   "predicted targets of each network before masking, drawn horizontally with the number of technical genes "
+   "at the right of each bar; four units are knockouts and one (CMTM8) is an overexpression. (B) Strongest "
+   "predicted targets that remain after masking these families; only the PRMT2 network in CD8 effector "
+   "memory T cells retains interpretable targets."),
 }
 
 FIGS_ZH = {
  "fig1": (FIG_DIR + r"\Fig1.png",
-   "图1. 研究设计与宫颈单细胞/空间图谱。(A) 分析流程：从细胞类型特异的工具变量到组织层面核查，并标注每一步保留的单元数。"
-   "(B) 62,579个细胞的UMAP，供者包括4例正常与6例腺癌（ADC），按组别分面、按谱系着色。"
-   "(C,D) 一例HPV阳性正常宫颈（GSM6360689）与一例ADC（GSM6360692）的H&E切片，每个Visium位点绘为六谱系饼图。"
-   "(E) T细胞区室及七个亚群；共享谱系图例见图底部。"),
+   "图1. 宫颈单细胞与空间图谱。(A) 62,579个细胞的UMAP，供者包括4例正常与6例腺癌（ADC），按组别分面、按谱系着色。"
+   "(B,C) 一例HPV阳性正常宫颈（GSM6360689）与一例ADC（GSM6360692）的H&E切片，每个Visium位点绘为六谱系饼图。"
+   "(D) T细胞区室及七个亚群；共享谱系图例见图底部。"),
  "fig2": (FIG_DIR + r"\Fig2.png",
    "图2. 孟德尔随机化筛选经过校准但功效不足。(A) 按优势比排序的前21个基因\u2013细胞估计的森林图；实心标记为名义显著（P < 0.05），灰色为不显著。"
    "(B) 12,309个观测P值与均匀期望的Q\u2013Q图，\u03bbGC = 1.084。(C) 各细胞类型的名义显著率，虚线为期望的5%；"
@@ -136,9 +135,9 @@ FIGS_ZH = {
    "(B) 三个候选基因在七个T细胞亚群的表达（点大小为表达细胞比例，颜色为标准化均值）。"
    "(C) 各基因、各亚群的供者层面伪聚合差异（\u0394，ADC减正常）；所有比较均未通过FDR校正。"),
  "fig5": (FIG_DIR + r"\Fig5.png",
-   "图5. 虚拟扰动由技术信号主导。(A) 各网络前十个预测靶标中解离、线粒体、核糖体与免疫球蛋白相关基因的比例（屏蔽前）；"
-   "5个单元中4个为敲除，1个（CMTM8）为过表达。"
-   "(B) 屏蔽上述基因家族后仍保留的强预测靶标；仅CD8效应记忆T细胞中的PRMT2网络保留了可解释的靶标。"),
+   "图5. 虚拟扰动由技术信号主导。(A) 各网络前十个预测靶标在屏蔽前的组成，横向绘制，条形右侧标注技术基因数；"
+   "5个单元中4个为敲除，1个（CMTM8）为过表达。(B) 屏蔽上述基因家族后仍保留的强预测靶标；"
+   "仅CD8效应记忆T细胞中的PRMT2网络保留了可解释的靶标。"),
 }
 
 # ---------------------------------------------------------------- tables
