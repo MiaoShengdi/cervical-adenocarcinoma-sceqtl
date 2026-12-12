@@ -44,13 +44,10 @@ ART = [
        "expressed differently in ADC tissue? The questions were answered with MR in 14 cell types, with "
        "Bayesian colocalization, and with donor-level pseudobulk and spatial analysis, respectively."),
 
- ("P", "The position of the paper should be stated at the outset. The outcome has 142 cases and the "
-       "instruments explain a median of 3.9% of expression variance; the tissue comparison rests on four "
-       "normal and six ADC donors. Under these conditions a screen can rank hypotheses and can show which "
-       "of them fail, but it cannot establish causality. We therefore report the whole screen, including "
-       "the parts that did not work, downgrade the candidates to hypotheses, and describe what would be "
-       "needed to test them. We also report a re-audit of an earlier version of our own analysis, in which "
-       "a parameter error had inflated the colocalization probabilities."),
+ ("P", "The outcome has 142 cases and the instruments explain a median of 3.9% of expression variance; "
+       "the tissue comparison rests on four normal and six ADC donors. A screen under these conditions can "
+       "rank hypotheses and show which of them fail; it cannot establish causality. We therefore report "
+       "the screen in full and treat the candidates as hypotheses."),
 
  ("H1", "2. Materials and Methods"),
 
@@ -70,9 +67,8 @@ ART = [
        "T-cell biology; the list was then taken to colocalization, where a pair was accepted only at "
        "PP.H4 \u2265 0.8; and a candidate was counted as supported in tissue only if the donor-level "
        "comparison reached a false-discovery rate (FDR) below 0.05 with a direction concordant with the MR "
-       "estimate. The thresholds are stated so that the reader can see where the screen was allowed to "
-       "fail. None was changed after the results were known, and no gene was added or removed on the basis "
-       "of biological plausibility alone."),
+       "estimate. No threshold was changed after the results were known, and no gene was added or removed "
+       "on the basis of biological plausibility alone."),
 
  ("H2", "2.2. Exposure: cell-type-specific eQTL instruments"),
  ("P", "Instruments came from OneK1K, a single-cell eQTL catalogue derived from 982 donors of European "
@@ -80,9 +76,7 @@ ART = [
        "pair we selected variants with P < 5 \u00d7 10\u22126 within \u00b1 1 Mb of the gene body and clumped them at "
        "r\u00b2 < 0.01, retaining one index variant per linkage-disequilibrium block; pairs were kept only when "
        "every instrument had F > 10. Clumping was run within each cell type, so the same variant could "
-       "instrument the same gene in more than one subset. This is intended: the question is whether "
-       "expression in a particular cell type matters, and collapsing the subsets would answer a different "
-       "one."),
+       "instrument the same gene in more than one subset."),
 
  ("P", "This gave 19,033 variants forming 11,576 gene\u2013cell exposures. First-stage F was taken from the "
        "OneK1K tables and converted to the variance explained as R\u00b2 = F/(F + n \u2212 2) with n = 982, so the "
@@ -97,7 +91,7 @@ ART = [
  ("P", "The outcome was FinnGen release 12 endpoint C3_CERVIX_ADENO_EXALLC, 142 cases and 222,078 controls "
        "of Finnish ancestry [{R:kurki2023}]. The endpoint aggregates hospital discharge diagnoses and causes "
        "of death, so it mixes prevalent and incident tumours and cannot separate screening-detected from "
-       "symptom-detected disease; it was used as distributed. No restriction was placed on age, calendar "
+       "symptom-detected disease. No restriction was placed on age, calendar "
        "year or HPV status, because HPV status is not released at the individual level. Summary statistics "
        "were on GRCh38 and were generated with the standard FinnGen pipeline. The exposure and outcome "
        "samples do not overlap, so no overlap correction was needed. Genomic inflation was described rather "
@@ -105,9 +99,7 @@ ART = [
 
  ("P", "Power was calculated for a two-sided test at \u03b1 = 0.05 with the observed case fraction "
        "(142/222,220) and the observed instrument R\u00b2. At the median R\u00b2 of 3.9% the detectable odds ratio "
-       "was about 1.8, and at the upper decile of instrument strength (13.2%) about 1.4. These numbers set "
-       "the interpretation rather than the design: the screen was sized by the endpoint that exists, not by "
-       "the effect one would wish to detect."),
+       "was about 1.8, and at the upper decile of instrument strength (13.2%) about 1.4."),
 
  ("H2", "2.4. Harmonisation and Mendelian randomization"),
  ("P", "Variants were matched by rsID after checking that identifiers were unique within each file, and "
@@ -345,8 +337,8 @@ ART = [
        "interval, its strongest variant reaching only about 2.5 units of \u2212log10 P. The correct "
        "interpretation is not that the signals are independent but that only one is present: within these "
        "regions the ADC GWAS carries essentially no information, and no colocalization model can extract a "
-       "shared variant from an absent signal. This is the most important result of the study and the "
-       "opposite of what the earlier, uncorrected analysis suggested."),
+       "shared variant from an absent signal. This result, not the candidate list, is what the screen "
+       "establishes."),
 
  ("FIG", "fig3"),
 
@@ -407,11 +399,10 @@ ART = [
        "loci there were driven by the squamous component; the analysis unit, since a gene-level test across "
        "14 cell types borrows strength while our per-subset estimates carry the full testing penalty; and "
        "the colocalization settings, since an explicit case fraction and rsID matching change the "
-       "posterior. None of this makes the earlier results wrong; it makes clear that a histology-specific "
-       "question needs a histology-specific sample size."),
+       "posterior. A histology-specific question therefore needs a histology-specific sample size."),
 
- ("P", "Why colocalization failed deserves a plain statement, because the answer is not that the genes are "
-       "wrong. The eQTL signals here are among the strongest in the catalogue, with regional minima between "
+ ("P", "Colocalization failed for a statistical reason, not a biological one. The eQTL signals here are "
+       "among the strongest in the catalogue, with regional minima between "
        "10\u221227 and 10\u221266, while the ADC signals in the same intervals are indistinguishable from noise. "
        "Colocalization asks whether one variant drives both traits; when one trait has no signal the answer "
        "must be no, for a statistical rather than a biological reason. This also explains why PP.H4 values "
@@ -441,13 +432,12 @@ ART = [
  ("P", "The perturbation analysis illustrates a general problem in applying network methods to "
        "tissue-derived data. Four of five networks, built either by deleting the outgoing edges of the target "
        "or by amplifying them three-fold, were dominated by dissociation, mitochondrial, ribosomal and "
-       "immunoglobulin genes, and after masking almost nothing remained. We report the masked "
-       "result rather than the unmasked one, even though the unmasked result looks more like a result, "
-       "because the unmasked ranking measures the preparation. The single interpretable prediction, GPR183 "
+       "immunoglobulin genes, and after masking almost nothing remained. The masked ranking is reported "
+       "because the unmasked one measures the preparation. The single interpretable prediction, GPR183 "
        "and EOMES downstream of PRMT2 in CD8 effector-memory cells, is a hypothesis about trafficking and "
        "effector differentiation that needs functional testing."),
 
- ("P", "The limitations are substantial. The outcome has 142 cases, which limits power more than any "
+ ("P", "The outcome has 142 cases, which limits power more than any "
        "analytical choice; the exposure is blood eQTL, not cervical eQTL, so instrumented expression need "
        "not match expression in the cervix; the tissue comparison rests on ten donors from three datasets "
        "collected with different protocols, and four versus six donors cannot support a variance-sensitive "
