@@ -40,11 +40,12 @@ Scripts are numbered in the order they were run inside each folder.
 
 ## Software
 
-R 4.4.2 (Seurat 5.1.0, Harmony 1.2.0, inferCNV 1.26.0, coloc 5.2.1,
-TwoSampleMR 0.6.9, scTenifoldNet 1.4.3 with the row-scaling modification
-described in `05_perturbation/PATCH_scTenifoldKnk.md`, clusterProfiler,
-ggplot2, patchwork) and Python 3.11 (pandas, openpyxl, python-docx) for stream
-parsing of the 21-million-row FinnGen file and for document assembly.
+R 4.4.2 (Seurat 5.4.0, Harmony 2.0.2, scDblFinder 1.25.4, inferCNV 1.22.0,
+coloc 5.2.3, TwoSampleMR 0.6.29, scTenifoldNet 1.4.3 with the row-scaling
+modification described in `05_perturbation/PATCH_scTenifoldKnk.md`,
+clusterProfiler, ggplot2, patchwork) and Python 3.11 (pandas, openpyxl,
+python-docx) for stream parsing of the 21-million-row FinnGen file and for
+document assembly.
 
 ## Paths
 
@@ -61,12 +62,48 @@ your local copy of the data.
    makes a single-instrument Wald ratio non-significant by construction
    (Z = beta_Y / se_Y equals the GWAS Z). `03_mr/01_mr_screen_corrected.R` is
    the version used in the paper: the filter is removed, alleles are aligned by
-   rsID, and the Steiger direction test is applied. Results differ accordingly
-   (12,309 estimates; 714 nominal; 9 FDR-significant).
+   rsID, and the Steiger direction test is applied. `03_mr/06_rebuild_mr_dedup.R`
+   then collapses repeated conditional records of the same variant (see below),
+   which gives 12,309 estimates, 624 nominal (5.1%) and no estimate surviving
+   FDR correction (minimum q = 0.936).
 2. **Colocalisation.** The first pass matched eQTL and GWAS by genomic position
    and left the case fraction `s` at its default. `04_coloc/06_coloc_by_rsid.R`
    matches by rsID, passes N = 982, N = 222,220, s = 142/222,220 and MAF
-   explicitly, and returns PP.H4 = 0.001–0.165 for the 28 pairs.
+   explicitly, and returns PP.H4 = 0.013–0.186 for the 45 pairs.
+
+## Collapsing repeated conditional records
+
+OneK1K reports conditional eQTL analyses: the same variant recurs across rounds
+for one gene and cell type under a different conditioning set, so those rows are
+not independent instruments. `03_mr/06_rebuild_mr_dedup.R` keeps one record per
+gene, cell type and rsID — the round with the smallest exposure P value — and
+exports the full alignment table so the step can be audited.
+
+| Stage | n |
+|---|---|
+| Exposure records (19,032 in the source file, after collapsing 3,644 repeats) | 15,388 unique gene–cell–variant combinations |
+| Matched to the FinnGen file | 18,077 |
+| Allele-mismatch removed | 219 |
+| Ambiguous palindromic removed (MAF > 0.42 in both sets) | 297 |
+| Aligned records | 17,561 |
+| Unique after collapsing 3,159 repeats in 1,655 groups | 14,402 |
+| Gene–cell exposures with at least one instrument | 12,309 of 12,858 |
+| Estimates (single instrument / two or more) | 10,831 / 1,478 |
+
+The rule retains the strongest instrument for each pair: repeated records
+differed in effect size (median 14% of the larger absolute estimate) and
+reversed sign in 451 groups. This is stated in the Methods and the limitations.
+A stricter sensitivity analysis removes every palindromic variant regardless of
+frequency (`03_mr/07_palindromic_strict.py`), leaving 10,811 estimates, 403
+nominal (3.7%) and no FDR-significant estimate; RAC1 remains the strongest
+signal. Outputs are `S7_MR_all_new.csv`, `S8_harmonised_new.csv`,
+`S2_sensitivity_new.csv`, `S4_squamous_new.csv` and
+`S11_palindromic_strict.csv`; `08_tables/05_build_supplementary_workbook.py`
+assembles supplementary Tables S1–S11 from them.
+
+Figures 2 and 3 were redrawn from the collapsed table with
+`07_figures/11_fig2_v4.R`, `07_figures/12_fig3D_pph4_v4.R` and
+`07_figures/13_assemble_v4.R`.
 
 ## Virtual perturbation
 
@@ -94,7 +131,7 @@ built within a single group, so five units give ten networks.
 
 ## Note on inferCNV
 
-The malignant-epithelium call used inferCNV 1.26.0 on the epithelial
+The malignant-epithelium call used inferCNV 1.22.0 on the epithelial
 compartment with endothelial, fibroblast and smooth-muscle cells as three
 reference groups, scoring each cell's copy-number state (−2 to +2) and
 thresholding the summed score at 2,000 (Methods 2.6). That step was run
