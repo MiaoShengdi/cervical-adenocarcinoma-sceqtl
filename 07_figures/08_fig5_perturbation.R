@@ -2,8 +2,8 @@
 
 ## ============================================================
 ## Fig5 v2 —— 虚拟扰动"技术信号"敏感性分析（探索性）
-## A：10 个网络 top-10 位移基因中技术基因（HSP / MT- / 核糖体 / 免疫球蛋白）占比
-## B：屏蔽技术基因后，5 个 ADC 网络仍保留的位移基因
+## A：10 个网络 top-10 位移基因中技术基因（HSP/DNAJ、MT-、核糖体、免疫球蛋白、immediate early）占比
+## B：从原始 top-10 中剔除这些技术基因后保留在 5 个 ADC 网络中的位移基因（最多 5 个）
 ## ============================================================
 source("00_style/00_style.R")
 suppressPackageStartupMessages({ library(data.table); library(ggplot2); library(patchwork) })
@@ -18,7 +18,8 @@ classify <- function(g) {
   ifelse(grepl("^HSP|^DNAJ", g), "Chaperone",
   ifelse(grepl("^MT-", g), "Mitochondrial",
   ifelse(grepl("^RP[SL]", g), "Ribosomal",
-  ifelse(grepl("^IG[HKL]", g), "Immunoglobulin", "Other"))))
+  ifelse(grepl("^IG[HKL]", g), "Immunoglobulin",
+  ifelse(grepl("^FOS|^JUN|^IER", g), "Immediate early", "Other")))))
 }
 
 ## ---- A ----

@@ -1,27 +1,52 @@
-# --------------------------------------------------------------
+# Technical-gene masking for the ten scTenifoldKnk networks (Figure 4).
+# Technical families follow Methods 2.9: HSP|DNAJ, MT-, RP[SL], IG[HKL], FOS|JUN|IER.
+# top5_masked is the top five non-technical genes retained from the original
+# top-ten list, which is the panel B display rule used in Figure 4.
+import csv
+import re
+from collections import defaultdict
 
-import pandas as pd, re
-p = r"E:\宫颈腺癌sceqtl\图片_MDPI重绘\01_data\perturbation_long.csv"
-d = pd.read_csv(p)
-print(d.shape)
-print(d.groupby(["unit","state","mode"]).size())
+SRC = r"E:\宫颈腺癌sceqtl\图片_MDPI重绘\01_data\perturbation_long.csv"
+OUT = r"E:\宫颈腺癌sceqtl\依据模拟审稿意见进行修改\perturb_masked_top.csv"
 
-tech = re.compile(r"^(HSPA1A|HSPA1B|HSPA1L|MT-|IGKC|IGLC|IGHG|IGHA|IGHM|IGKV|IGLV|S100A9|S100A8|IGFBP7|DNAJB1)$")
-def is_tech(g):
-    return bool(tech.match(str(g)))
+TECH = re.compile(r"^(?:HSP|DNAJ|MT-|RP[SL]|IG[HKL]|FOS|JUN|IER)")
 
-rows = []
-for (u,s,m), g in d.groupby(["unit","state","mode"]):
-    top = g.sort_values("Z", ascending=False).head(10)
-    top_all = "; ".join(f"{r.gene}({r.Z:.2f})" for r in top.itertuples())
-    g2 = g[~g.gene.apply(is_tech)]
-    top2 = g2.sort_values("Z", ascending=False).head(5)
-    top_msk = "; ".join(f"{r.gene}({r.Z:.2f})" for r in top2.itertuples())
-    rows.append(dict(unit=u, state=s, mode=m,
-                     top10_all=top_all, top5_masked=top_msk,
-                     n_sig=int(g.significant.sum())))
-out = pd.DataFrame(rows)
-out.to_csv(r"E:\宫颈腺癌sceqtl\依据模拟审稿意见进行修改\perturb_masked_top.csv", index=False)
-pd.set_option("display.width", 250)
-pd.set_option("display.max_colwidth", 200)
-print(out.to_string(index=False))
+
+def fmt(rows):
+    return "; ".join(f"{r['gene']}({float(r['Z']):.2f})" for r in rows)
+
+
+def main():
+    groups = defaultdict(list)
+    with open(SRC, newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            row["Z"] = float(row["Z"])
+            groups[(row["unit"], row["state"], row["mode"])].append(row)
+
+    out = []
+    for unit, state, mode in sorted(groups):
+        rows = sorted(groups[(unit, state, mode)], key=lambda r: r["Z"], reverse=True)
+        top10 = rows[:10]
+        retained = [r for r in top10 if not TECH.match(r["gene"])][:5]
+        n_sig = sum(str(r["significant"]).strip().upper() in {"TRUE", "1", "1.0"} for r in rows)
+        out.append({
+            "unit": unit,
+            "state": state,
+            "mode": mode,
+            "top10_all": fmt(top10),
+            "top5_masked": fmt(retained),
+            "n_sig": n_sig,
+        })
+
+    with open(OUT, "w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=["unit", "state", "mode", "top10_all", "top5_masked", "n_sig"])
+        writer.writeheader()
+        writer.writerows(out)
+
+    for row in out:
+        print(f"{row['unit']} {row['state']:<7} n_sig={row['n_sig']:<2} "
+              f"top10_all=[{row['top10_all']}] top5_masked=[{row['top5_masked']}]")
+
+
+if __name__ == "__main__":
+    main()
