@@ -1,0 +1,10 @@
+Metric,Value
+Estimates,11821
+Nominal_P_lt_0.05,607
+Nominal_percent,5.1
+Min_q_BH,0.929
+Median_F,38.29
+Median_R2_percent,3.76
+R2_10th_percentile_percent,2.28
+R2_90th_percentile_percent,13.18
+LambdaGC,1.0238

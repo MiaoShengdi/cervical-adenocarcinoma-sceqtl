@@ -1,0 +1,9 @@
+Subset,Analysis,Group,n_donors,Median_%_of_T_cells,Min_%,Max_%,Donor_values_%,Exact_Wilcoxon_P
+Treg,Primary (10 donors),Normal,4,6.623,4.70,10.80,Control.GSM6360680:10.80; Control.GSM6360681:6.78; Control.GSM6360682:6.46; Control.GSM6360683:4.70,0.0095
+Treg,Primary (10 donors),ADC,6,18.193,11.32,35.75,Treat.GSM5917940:14.35; Treat.GSM5917941:13.74; Treat.GSM5917942:30.51; Treat.GSM5917943:35.75; Treat.GSM5917944:22.04; Treat.GSM6360688:11.32,0.0095
+Treg,Sensitivity: excluding GSM6360688,Normal,4,,,,,0.0159
+Treg,Sensitivity: excluding GSM6360688,ADC,5,,,,,0.0159
+CD8_exhausted,Primary (10 donors),Normal,4,0.173,0.11,0.60,Control.GSM6360680:0.20; Control.GSM6360681:0.15; Control.GSM6360682:0.11; Control.GSM6360683:0.60,0.0095
+CD8_exhausted,Primary (10 donors),ADC,6,9.492,4.06,14.17,Treat.GSM5917940:7.80; Treat.GSM5917941:5.49; Treat.GSM5917942:11.19; Treat.GSM5917943:14.17; Treat.GSM5917944:14.08; Treat.GSM6360688:4.06,0.0095
+CD8_exhausted,Sensitivity: excluding GSM6360688,Normal,4,,,,,0.0159
+CD8_exhausted,Sensitivity: excluding GSM6360688,ADC,5,,,,,0.0159

@@ -1,0 +1,4 @@
+cell,gene,lead,z_obs_lead,z_star,cases
+cd4et,PRMT2,rs11910707,-1.8,3.8,635
+cd8nc,SERPINB6,rs62391542,1.86,3.75,575
+cd4et,CMTM8,rs7632486,-1.88,3.9,608

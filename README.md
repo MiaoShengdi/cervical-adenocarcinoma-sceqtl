@@ -1,13 +1,15 @@
 # Cervical adenocarcinoma sceQTL — analysis code
 
-Code accompanying the manuscript **"Genetically Predicted T-Cell Gene Expression and
-Cervical Adenocarcinoma: A Hypothesis-Generating Multi-Omics Screen"** (IJMS, Article).
+Code accompanying the manuscript **"Genetically Predicted Immune-Cell Gene Expression and
+Cervical Adenocarcinoma: A Cell-Type-Resolved Mendelian Randomization Screen"** (IJMS, Article;
+revised version, tag `v_revision1`).
 
-The repository contains every script used for the adenocarcinoma (ADC) endpoint:
-the cell-type-specific Mendelian randomisation (MR) screen, the colocalisation
-re-run, the single-cell and spatial transcriptomics checks, the virtual
-perturbation experiments, the TCGA/GSE44001 tissue validation, and the code that
-draws Figures 1–5 and Tables 1–3.
+The repository contains the scripts used for the adenocarcinoma (ADC) endpoint:
+the cell-type-resolved Mendelian randomisation (MR) screen, the colocalisation
+re-run, the single-cell and spatial transcriptomics checks and the exploratory
+virtual-perturbation analysis, together with the intermediate tables added in
+revision (`10_revision_intermediate/`). Figures 1–4 and Tables 1–3 of the
+revised manuscript are generated from these outputs.
 
 ## Data
 
@@ -20,7 +22,7 @@ All input data are public and were not re-distributed here.
 | GSE208653 (9 samples, normal → HSIL → SCC → ADC) | single cell | GEO |
 | GSE197461 (5 ADC samples) | single cell | GEO |
 | GSE208654 (1 normal, 1 ADC Visium section) | spatial | GEO |
-| TCGA-CESC, GSE44001 | tissue validation | GDC / GEO |
+| TCGA-CESC, GSE44001 | exploratory analyses of an earlier version, not reported in the manuscript | GDC / GEO |
 
 ## Layout
 
@@ -28,13 +30,14 @@ All input data are public and were not re-distributed here.
 |---|---|
 | `01_single_cell` | annotation, T-cell re-clustering and subtyping, candidate expression, pseudotime, donor-level tests |
 | `02_spatial` | Visium processing, section integration, six-lineage pie plots |
-| `03_mr` | instrument-free MR screen, Steiger direction, FDR scenarios, forest data |
+| `03_mr` | MR screen (Wald ratio / IVW), pleiotropy and FDR summaries, forest data |
 | `04_coloc` | per-cell `coloc` runs and the rsID-based re-run |
-| `05_perturbation` | scTenifoldKnk virtual knockout and overexpression |
-| `06_tcga_validation` | TCGA-CESC and GSE44001 analyses |
-| `07_figures` | panel code and the assembly script for Figures 1–5 |
+| `05_perturbation` | scTenifoldKnk virtual knockout and overexpression (exploratory) |
+| `06_tcga_validation` | exploratory TCGA-CESC and GSE44001 analyses; not reported in the manuscript |
+| `07_figures` | panel code and the assembly script for Figures 1–4 |
 | `08_tables` | derived tables that feed the figures and supplementary files |
 | `09_manuscript` | numbers, English/Chinese text and the docx builder |
+| `10_revision_intermediate` | intermediate tables added in revision (see its own `README.md`) |
 
 Scripts are numbered in the order they were run inside each folder.
 
@@ -62,10 +65,14 @@ your local copy of the data.
    makes a single-instrument Wald ratio non-significant by construction
    (Z = beta_Y / se_Y equals the GWAS Z). `03_mr/01_mr_screen_corrected.R` is
    the version used in the paper: the filter is removed, alleles are aligned by
-   rsID, and the Steiger direction test is applied. `03_mr/06_rebuild_mr_dedup.R`
+   rsID, and Steiger statistics are computed but not used as a filter
+   (Methods 2.4). `03_mr/06_rebuild_mr_dedup.R`
    then collapses repeated conditional records of the same variant (see below),
    which gives 12,309 estimates, 624 nominal (5.1%) and no estimate surviving
-   FDR correction (minimum q = 0.936).
+   FDR correction (minimum q = 0.936). The first-round (unconditional) eQTL
+   sensitivity analysis that addresses the winner's curse of this collapse is in
+   `10_revision_intermediate/scripts/first_round_mr.R` (Table S12; summary in
+   `10_revision_intermediate/first_round_sensitivity_summary.csv`).
 2. **Colocalisation.** The first pass matched eQTL and GWAS by genomic position
    and left the case fraction `s` at its default. `04_coloc/06_coloc_by_rsid.R`
    matches by rsID, passes N = 982, N = 222,220, s = 142/222,220 and MAF
@@ -129,12 +136,44 @@ and run the CMTM8 unit with `ifko = "over", expfold = 3`. See the folder
 Four units are knockouts and one is an overexpression. Each network is
 built within a single group, so five units give ten networks.
 
+## Revision (tag `v_revision1`)
+
+The revised manuscript reports the same screen with the following changes, all
+backed by files in `10_revision_intermediate/`:
+
+- **Predicted doublets (5,615; 9.0%) are removed from all primary analyses**
+  (56,964 cells, 23,023 T cells; 62,579 and 24,473 before removal). The
+  doublet-retained analysis is kept as a sensitivity analysis
+  (`doublet_retained_pseudobulk.csv`; Table S5).
+- **Donor composition is tested at the donor level** (exact Wilcoxon, four
+  normal vs six ADC donors): Treg 7.0% → 18.3%, exhausted CD8 0.3% → 8.5%,
+  P = 0.0095 (2/210), P = 0.0159 after excluding GSM6360688. Per-donor values and
+  tests: `donor_composition_doublet_excluded.csv`, `donor_level_tests.csv`.
+- **Squamous endpoint comparison uses a formal test** of the difference between
+  effect estimates, z = (b_ADC − b_SQ)/√(se_ADC² + se_SQ²), which ignores the
+  shared-control covariance: `squamous_difference_tests.csv`.
+- **Colocalization is reported as a sample-size question** (575–635 ADC cases
+  would be needed for PP.H4 = 0.8; `coloc_samplesize_needed.csv`), and the 45
+  pairs are flagged where the gene lies in the MHC region
+  (`mhc_gene_flags.csv`).
+- **First-round (unconditional) eQTL sensitivity** addressing the winner's
+  curse of the repeated-record collapse: `first_round_sensitivity_summary.csv`,
+  `first_round_sensitivity_candidates.csv`.
+- **Spatial label transfer is presented as illustrative** and checked against
+  marker expression at spot level: `spatial_toplabel_counts.csv`,
+  `spatial_marker_means_by_label.csv`.
+
+The revision scripts that produced these tables are in
+`10_revision_intermediate/scripts/`.
+
 ## Note on inferCNV
 
 The malignant-epithelium call used inferCNV 1.22.0 on the epithelial
 compartment with endothelial, fibroblast and smooth-muscle cells as three
 reference groups, scoring each cell's copy-number state (−2 to +2) and
-thresholding the summed score at 2,000 (Methods 2.6). That step was run
+thresholding the summed score at 2,000 (Methods 2.6; the score distribution is
+shown in Figure S2 of the revision: the five malignant clusters had median
+scores of 2,211–4,079 and the remaining clusters 867–1,745). That step was run
 interactively and its script was not archived with the other scripts; the
 `infercnv` object and its outputs are kept with the project archive.
 

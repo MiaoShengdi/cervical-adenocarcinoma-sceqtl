@@ -1,0 +1,12 @@
+"Section","TopLabel","Spots","Pct"
+"Control.GSM6360689","endothelial cells",386,36.6
+"Control.GSM6360689","fibroblasts",35,3.3
+"Control.GSM6360689","macrophages",13,1.2
+"Control.GSM6360689","Normal epi",255,24.2
+"Control.GSM6360689","SMC",1,0.1
+"Control.GSM6360689","T cells",364,34.5
+"Treat.GSM6360692","ADC-mal",16,1
+"Treat.GSM6360692","fibroblasts",358,22.5
+"Treat.GSM6360692","Normal epi",196,12.3
+"Treat.GSM6360692","SMC",19,1.2
+"Treat.GSM6360692","T cells",1004,63
