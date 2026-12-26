@@ -113,7 +113,10 @@ assembles supplementary Tables S1–S11 from them.
 
 Figures 2 and 3 were redrawn from the collapsed table with
 `07_figures/11_fig2_v4.R`, `07_figures/12_fig3D_pph4_v4.R` and
-`07_figures/13_assemble_v4.R`.
+`07_figures/13_assemble_v4.R`. Earlier scripts `07_figures/01_fig1A_pipeline_flow.R`,
+`07_figures/04_fig2_forest_qq_nominal.R` and `07_figures/07_fig3D_pph4.R` are
+retained for provenance only; they are superseded by the current figure scripts
+and their outputs are not used in the revised manuscript.
 
 ## Virtual perturbation
 
