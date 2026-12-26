@@ -23,7 +23,7 @@ cat("\n=== Power ===\n")
 N <- 222220; K <- 142/222220
 se <- function(R2) 1/sqrt(N*K*(1-K)*R2)
 z805 <- function(alpha) qnorm(1-alpha/2) + qnorm(0.8)
-for (R2 in c(0.0394, 0.132)) {
+for (R2 in c(0.0400, 0.1397, 0.0376)) {  # main median, main upper decile, first-round median
   cat("R2", R2, "SE", se(R2), " OR80 nominal", exp(z805(0.05)*se(R2)),
       " OR80 BH", exp(z805(0.05/12309)*se(R2)), "\n")
   cat("   power OR=1.8 nominal:", pnorm(log(1.8)/se(R2) - qnorm(0.975)), "\n")

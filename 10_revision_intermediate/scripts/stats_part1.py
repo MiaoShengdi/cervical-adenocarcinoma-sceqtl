@@ -73,6 +73,18 @@ print('\nnominal ADC estimates with matched S4:',len(zs))
 print('  |z|>1.96 count:',sum(1 for x in zs if x[0]>1.96),'|z|>2.58:',sum(1 for x in zs if x[0]>2.58))
 for x in zs[:15]: print('  top',x)
 
+# formal difference tests for every shared pair, with BH correction
+allz=[]
+for k,r7 in d7.items():
+    if k in d4:
+        r4=d4[k]; d,se,z,pv=zdiff(r7,r4); allz.append((pv,k,z))
+allz.sort(key=lambda x:x[0])
+n=len(allz); qmap={}; run=1.0
+for i in range(n-1,-1,-1):
+    run=min(run, allz[i][0]*n/(i+1)); qmap[allz[i][1]]=run
+print('\nall shared difference tests:',n,'nominal P<0.05:',sum(1 for x in allz if x[0]<0.05),
+      'expected:',0.05*n,'min q:',min(qmap.values()),'q<0.05:',sum(1 for v in qmap.values() if v<0.05))
+
 # POU5F1, BRK1 rows
 for g in ['POU5F1','BRK1','SERPINB9','TSTD1','C6orf25']:
     print('\n',g)
