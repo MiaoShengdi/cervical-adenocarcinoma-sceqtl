@@ -149,7 +149,7 @@ ci_win = hdr.index("Cis window") + 1
 n = 0
 for r in range(2, ws3.max_row + 1):
     if ws3.cell(r, ci_win).value:
-        ws3.cell(r, ci_win).value = "TSS ± 1 Mb"
+        ws3.cell(r, ci_win).value = "Gene body ± 1 Mb"
         n += 1
 span_i = hdr.index("Cis span (kb)") + 1
 spans = [ws3.cell(r, span_i).value for r in range(2, ws3.max_row + 1)
