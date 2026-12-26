@@ -38,7 +38,7 @@ All input data are public and were not re-distributed here.
 | `06_tcga_validation` | exploratory TCGA-CESC and GSE44001 analyses; not reported in the manuscript |
 | `07_figures` | panel code and the assembly script for Figures 1–4 |
 | `08_tables` | derived tables that feed the figures and supplementary files |
-| `09_manuscript` | numbers, English/Chinese text and the docx builder |
+| `09_manuscript` | archived earlier draft text and builder (superseded; its numbers are not used in the revised manuscript) |
 | `10_revision_intermediate` | intermediate tables added in revision (see its own `README.md`) |
 | `11_hpa_ihc` | Human Protein Atlas v26 immunohistochemistry XML, extraction script and patient-level/summary tables (Tables S14–S15; Figure S3) |
 
