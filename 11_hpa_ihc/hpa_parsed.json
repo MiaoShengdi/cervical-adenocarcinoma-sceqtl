@@ -1,0 +1,2974 @@
+{
+ "PRMT2": {
+  "gene": "PRMT2",
+  "ensembl": "ENSG00000160310",
+  "uniprot": "P55345",
+  "version": "26",
+  "antibodies": [
+   {
+    "id": "HPA018976",
+    "rrid": "AB_1855719",
+    "clonality": "pAb",
+    "normal_cervix": {
+     "cells": [
+      {
+       "cellType": "Glandular cells",
+       "staining": "not detected",
+       "intensity": "negative",
+       "quantity": "none",
+       "location": "none"
+      },
+      {
+       "cellType": "Squamous epithelial cells",
+       "staining": "not detected",
+       "intensity": "negative",
+       "quantity": "none",
+       "location": "none"
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "77",
+       "patientId": "1896",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45383_B_7_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "55",
+       "patientId": "2005",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45383_B_8_3.jpg"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "cancer": {
+     "tissueCell": [
+      {
+       "cellType": "Tumor cells",
+       "levels": [
+        [
+         "staining",
+         "12",
+         "not detected"
+        ]
+       ]
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "55",
+       "patientId": "470",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "57",
+       "patientId": "642",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "36",
+       "patientId": "1733",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "34",
+       "patientId": "1751",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "86",
+       "patientId": "1881",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ],
+          [
+           "Endometrium",
+           "T-84000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ],
+          [
+           "Endometrium",
+           "T-84000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "44",
+       "patientId": "2480",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Weak"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "32",
+       "patientId": "2841",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "35",
+       "patientId": "3333",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_4_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "70",
+       "patientId": "3382",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "46",
+       "patientId": "3400",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "63",
+       "patientId": "3409",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_5_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "39",
+       "patientId": "3500",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/18976/45380_B_6_4.jpg"
+         ]
+        }
+       ]
+      }
+     ],
+     "summary_ab": "Lymphomas showed cytoplasmic staining of varying intensities. Remaining cancer tissues were negative."
+    }
+   },
+   {
+    "id": "HPA029591",
+    "rrid": "AB_10601250",
+    "clonality": "pAb",
+    "normal_cervix": {
+     "cells": [
+      {
+       "cellType": "Glandular cells",
+       "staining": "low",
+       "intensity": "moderate",
+       "quantity": "<25%",
+       "location": "cytoplasmic/membranous"
+      },
+      {
+       "cellType": "Squamous epithelial cells",
+       "staining": "low",
+       "intensity": "moderate",
+       "quantity": "<25%",
+       "location": "cytoplasmic/membranous"
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "36",
+       "patientId": "1773",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62525_B_9_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "27",
+       "patientId": "2004",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62525_B_7_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "55",
+       "patientId": "2005",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62525_B_8_3.jpg"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "cancer": {
+     "tissueCell": [
+      {
+       "cellType": "Tumor cells",
+       "levels": [
+        [
+         "staining",
+         "1",
+         "medium"
+        ],
+        [
+         "staining",
+         "11",
+         "not detected"
+        ]
+       ]
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "51",
+       "patientId": "531",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_8.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_7.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "36",
+       "patientId": "1733",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_6.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_5.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "34",
+       "patientId": "1751",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_2.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_1.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "44",
+       "patientId": "2480",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "31",
+       "patientId": "2987",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_8.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_7.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "70",
+       "patientId": "3382",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_4.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "46",
+       "patientId": "3400",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_8.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_7.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "63",
+       "patientId": "3409",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_4.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "39",
+       "patientId": "3500",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_2.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_6_1.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "38",
+       "patientId": "3797",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_4.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "48",
+       "patientId": "3878",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_6.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_4_5.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "60",
+       "patientId": "3880",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_2.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/29591/62522_B_5_1.jpg"
+         ]
+        }
+       ]
+      }
+     ],
+     "summary_ab": "Most colorectal and thyroid cancers as well as a few cases of for example malignant melanomas, ovarian and skin cancers displayed moderate cytoplasmic immunoreactivity. Remaining cancer tissues were weakly stained or negative."
+    }
+   }
+  ],
+  "overall_summary": "Cytoplasmic expression in most tissues.",
+  "reliability": {
+   "level": "uncertain",
+   "description": "Pending external verification. Caution, Splice and/or transcript discrepancy exists."
+  }
+ },
+ "CMTM8": {
+  "gene": "CMTM8",
+  "ensembl": "ENSG00000170293",
+  "uniprot": "Q8IZV2",
+  "version": "26",
+  "antibodies": [
+   {
+    "id": "HPA055077",
+    "rrid": "AB_2682691",
+    "clonality": "pAb",
+    "normal_cervix": {
+     "cells": [
+      {
+       "cellType": "Glandular cells",
+       "staining": "low",
+       "intensity": "weak",
+       "quantity": "75%-25%",
+       "location": "cytoplasmic/membranous"
+      },
+      {
+       "cellType": "Squamous epithelial cells",
+       "staining": "low",
+       "intensity": "weak",
+       "quantity": "75%-25%",
+       "location": "cytoplasmic/membranous,nuclear"
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "36",
+       "patientId": "1773",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124739_B_9_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "36",
+       "patientId": "3401",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124739_B_8_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "26",
+       "patientId": "4490",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124739_B_7_3.jpg"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "cancer": {
+     "tissueCell": [
+      {
+       "cellType": "Tumor cells",
+       "levels": [
+        [
+         "staining",
+         "1",
+         "low"
+        ],
+        [
+         "staining",
+         "10",
+         "not detected"
+        ]
+       ]
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "55",
+       "patientId": "470",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Weak"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_4_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_4_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "36",
+       "patientId": "1733",
+       "level": {
+        "staining": "Low",
+        "intensity": "Weak"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_6_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_6_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "52",
+       "patientId": "2986",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_6_7.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "42",
+       "patientId": "3349",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_5_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_5_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "70",
+       "patientId": "3382",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_6_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_6_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "46",
+       "patientId": "4219",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_4_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_4_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "52",
+       "patientId": "4224",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_5_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "44",
+       "patientId": "4225",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_4_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "70",
+       "patientId": "4226",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_5_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_5_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "51",
+       "patientId": "4618",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_6_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_6_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "59",
+       "patientId": "4644",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Negative"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_4_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/55077/124735_B_4_2.jpg"
+         ]
+        }
+       ]
+      }
+     ],
+     "summary_ab": "Many renal, stomach, pancreatic and liver cancers along with a few melanomas, testis, urothelial and ovarian cancers showed weak to moderate cytoplasmic positivity with additional nuclear staining in several cases. Remaining cancer tissues were negative."
+    }
+   },
+   {
+    "id": "HPA073258",
+    "rrid": "AB_2686591",
+    "clonality": "pAb",
+    "normal_cervix": null,
+    "cancer": null
+   }
+  ],
+  "overall_summary": "Cytoplasmic expression in several tissues, including liver and pancreas.",
+  "reliability": {
+   "level": "approved",
+   "description": "Medium consistency between antibody staining and RNA expression data. Pending external verification. "
+  }
+ },
+ "SERPINB6": {
+  "gene": "SERPINB6",
+  "ensembl": "ENSG00000124570",
+  "uniprot": "P35237",
+  "version": "26",
+  "antibodies": [
+   {
+    "id": "HPA009668",
+    "rrid": "AB_1079919",
+    "clonality": "pAb",
+    "normal_cervix": {
+     "cells": [
+      {
+       "cellType": "Glandular cells",
+       "staining": "medium",
+       "intensity": "moderate",
+       "quantity": ">75%",
+       "location": "cytoplasmic/membranous"
+      },
+      {
+       "cellType": "Squamous epithelial cells",
+       "staining": "not detected",
+       "intensity": "weak",
+       "quantity": "<25%",
+       "location": "cytoplasmic/membranous"
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "55",
+       "patientId": "2005",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24629_B_8_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "65",
+       "patientId": "2434",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24629_B_7_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "39",
+       "patientId": "3313",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24629_B_9_3.jpg"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "cancer": {
+     "tissueCell": [
+      {
+       "cellType": "Tumor cells",
+       "levels": [
+        [
+         "staining",
+         "2",
+         "high"
+        ],
+        [
+         "staining",
+         "7",
+         "medium"
+        ],
+        [
+         "staining",
+         "2",
+         "low"
+        ],
+        [
+         "staining",
+         "1",
+         "not detected"
+        ]
+       ]
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "40",
+       "patientId": "978",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "39",
+       "patientId": "1716",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_4_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_4_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "34",
+       "patientId": "1751",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "86",
+       "patientId": "1881",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ],
+          [
+           "Endometrium",
+           "T-84000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_4_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ],
+          [
+           "Endometrium",
+           "T-84000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_4_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "44",
+       "patientId": "2480",
+       "level": {
+        "staining": "High",
+        "intensity": "Strong"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "44",
+       "patientId": "2528",
+       "level": {
+        "staining": "High",
+        "intensity": "Strong"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "32",
+       "patientId": "2841",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_4_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "38",
+       "patientId": "2988",
+       "level": {
+        "staining": "Low",
+        "intensity": "Weak"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "35",
+       "patientId": "3333",
+       "level": {
+        "staining": "Not detected",
+        "intensity": "Weak"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_4_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_4_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "70",
+       "patientId": "3382",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_6_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "46",
+       "patientId": "3400",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "63",
+       "patientId": "3409",
+       "level": {
+        "staining": "Low",
+        "intensity": "Weak"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/9668/24626_B_5_4.jpg"
+         ]
+        }
+       ]
+      }
+     ],
+     "summary_ab": "Moderate to strong cytoplasmic staining was seen in most cancer tissues, Strongest staining in prostate, ovarian, colorectal stomach and pancreatic cancers. Squamous cell carcinomas were among the weakest."
+    }
+   },
+   {
+    "id": "HPA012736",
+    "rrid": "AB_1856729",
+    "clonality": "pAb",
+    "normal_cervix": {
+     "cells": [
+      {
+       "cellType": "Squamous epithelial cells",
+       "staining": "medium",
+       "intensity": "moderate",
+       "quantity": ">75%",
+       "location": "cytoplasmic/membranous"
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "55",
+       "patientId": "2005",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28541_B_8_3.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "39",
+       "patientId": "3313",
+       "level": {},
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28541_B_9_3.jpg"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "cancer": {
+     "tissueCell": [
+      {
+       "cellType": "Tumor cells",
+       "levels": [
+        [
+         "staining",
+         "4",
+         "high"
+        ],
+        [
+         "staining",
+         "7",
+         "medium"
+        ]
+       ]
+      }
+     ],
+     "patients": [
+      {
+       "sex": "Female",
+       "age": "39",
+       "patientId": "1716",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_4_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_4_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "34",
+       "patientId": "1751",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "86",
+       "patientId": "1881",
+       "level": {
+        "staining": "High",
+        "intensity": "Strong"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ],
+          [
+           "Endometrium",
+           "T-84000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_4_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Normal tissue, NOS",
+           "M-00100"
+          ],
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ],
+          [
+           "Endometrium",
+           "T-84000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_4_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "44",
+       "patientId": "2480",
+       "level": {
+        "staining": "High",
+        "intensity": "Strong"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "44",
+       "patientId": "2528",
+       "level": {
+        "staining": "High",
+        "intensity": "Strong"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Adenocarcinoma, NOS",
+           "M-81403"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "32",
+       "patientId": "2841",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_4_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_4_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "38",
+       "patientId": "2988",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_1.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_2.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "70",
+       "patientId": "3382",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_5.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_6.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "46",
+       "patientId": "3400",
+       "level": {
+        "staining": "High",
+        "intensity": "Strong"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_7.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_8.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "63",
+       "patientId": "3409",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_5_4.jpg"
+         ]
+        }
+       ]
+      },
+      {
+       "sex": "Female",
+       "age": "39",
+       "patientId": "3500",
+       "level": {
+        "staining": "Medium",
+        "intensity": "Moderate"
+       },
+       "samples": [
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_3.jpg"
+         ]
+        },
+        {
+         "snomed": [
+          [
+           "Squamous cell carcinoma, NOS",
+           "M-80703"
+          ],
+          [
+           "Cervix",
+           "T-83000"
+          ]
+         ],
+         "imageUrls": [
+          "https://images.proteinatlas.org/12736/28538_B_6_4.jpg"
+         ]
+        }
+       ]
+      }
+     ],
+     "summary_ab": "Most cancer tissues showed moderate to strong cytoplasmic positivity. Strongest staining was seen in adenocarcinomas e.g. colorectal and pancreatic cancers."
+    }
+   }
+  ],
+  "overall_summary": "Ubiquitous cytoplasmic expression.",
+  "reliability": {
+   "level": "enhanced",
+   "description": "Medium consistency between antibody staining and RNA expression data. "
+  }
+ }
+}

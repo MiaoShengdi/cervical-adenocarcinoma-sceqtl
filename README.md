@@ -8,7 +8,8 @@ The repository contains the scripts used for the adenocarcinoma (ADC) endpoint:
 the cell-type-resolved Mendelian randomisation (MR) screen, the colocalisation
 re-run, the single-cell and spatial transcriptomics checks and the exploratory
 virtual-perturbation analysis, together with the intermediate tables added in
-revision (`10_revision_intermediate/`). Figures 1–4 and Tables 1–3 of the
+revision (`10_revision_intermediate/`) and the descriptive Human Protein Atlas
+immunohistochemistry reference (`11_hpa_ihc/`). Figures 1–4 and Tables 1–3 of the
 revised manuscript are generated from these outputs.
 
 ## Data
@@ -22,6 +23,7 @@ All input data are public and were not re-distributed here.
 | GSE208653 (9 samples, normal → HSIL → SCC → ADC) | single cell | GEO |
 | GSE197461 (5 ADC samples) | single cell | GEO |
 | GSE208654 (1 normal, 1 ADC Visium section) | spatial | GEO |
+| Human Protein Atlas, version 26 (IHC on cervical cancer and normal cervix sections) | descriptive protein-level reference (not validation) | https://www.proteinatlas.org |
 | TCGA-CESC, GSE44001 | exploratory analyses of an earlier version, not reported in the manuscript | GDC / GEO |
 
 ## Layout
@@ -38,6 +40,7 @@ All input data are public and were not re-distributed here.
 | `08_tables` | derived tables that feed the figures and supplementary files |
 | `09_manuscript` | numbers, English/Chinese text and the docx builder |
 | `10_revision_intermediate` | intermediate tables added in revision (see its own `README.md`) |
+| `11_hpa_ihc` | Human Protein Atlas v26 immunohistochemistry XML, extraction script and patient-level/summary tables (Tables S14–S15; Figure S3) |
 
 Scripts are numbered in the order they were run inside each folder.
 
@@ -162,9 +165,17 @@ backed by files in `10_revision_intermediate/`:
 - **Spatial label transfer is presented as illustrative** and checked against
   marker expression at spot level: `spatial_toplabel_counts.csv`,
   `spatial_marker_means_by_label.csv`.
+- **Descriptive HPA immunohistochemistry reference** added in `11_hpa_ihc/`:
+  patient-level HPA version 26 records for PRMT2, CMTM8 and SERPINB6 in 58
+  cervical cancer patient-by-antibody records (29 unique patients) and 24 normal
+  cervix records; SERPINB6 protein was detected in most tumours (9/12 and 11/11
+  at medium or high), whereas PRMT2 and CMTM8 were largely undetected in tumour
+  cells (0/12 and 1/12; 0/11 at medium or high). These annotations are not
+  linked to genotype, do not resolve T-cell subsets and are not independent
+  validation (Methods 2.11, Section 3.7, Tables S14–S15, Figure S3).
 
 The revision scripts that produced these tables are in
-`10_revision_intermediate/scripts/`.
+`10_revision_intermediate/scripts/` and `11_hpa_ihc/extract_hpa_ihc.py`.
 
 ## Note on inferCNV
 

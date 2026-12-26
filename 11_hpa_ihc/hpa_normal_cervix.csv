@@ -1,0 +1,25 @@
+﻿Gene,Ensembl,Antibody,RRID,HPA antibody reliability (gene level),Tissue set,Patient ID,Sex,Age,Cell type,Staining,Intensity,Quantity,Location,Image URLs (HPA)
+PRMT2,ENSG00000160310,HPA018976,AB_1855719,uncertain,Normal cervix,1896,Female,77,Glandular cells,not detected,negative,none,none,https://images.proteinatlas.org/18976/45383_B_7_3.jpg
+PRMT2,ENSG00000160310,HPA018976,AB_1855719,uncertain,Normal cervix,1896,Female,77,Squamous epithelial cells,not detected,negative,none,none,https://images.proteinatlas.org/18976/45383_B_7_3.jpg
+PRMT2,ENSG00000160310,HPA018976,AB_1855719,uncertain,Normal cervix,2005,Female,55,Glandular cells,not detected,negative,none,none,https://images.proteinatlas.org/18976/45383_B_8_3.jpg
+PRMT2,ENSG00000160310,HPA018976,AB_1855719,uncertain,Normal cervix,2005,Female,55,Squamous epithelial cells,not detected,negative,none,none,https://images.proteinatlas.org/18976/45383_B_8_3.jpg
+PRMT2,ENSG00000160310,HPA029591,AB_10601250,uncertain,Normal cervix,1773,Female,36,Glandular cells,low,moderate,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/29591/62525_B_9_3.jpg
+PRMT2,ENSG00000160310,HPA029591,AB_10601250,uncertain,Normal cervix,1773,Female,36,Squamous epithelial cells,low,moderate,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/29591/62525_B_9_3.jpg
+PRMT2,ENSG00000160310,HPA029591,AB_10601250,uncertain,Normal cervix,2004,Female,27,Glandular cells,low,moderate,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/29591/62525_B_7_3.jpg
+PRMT2,ENSG00000160310,HPA029591,AB_10601250,uncertain,Normal cervix,2004,Female,27,Squamous epithelial cells,low,moderate,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/29591/62525_B_7_3.jpg
+PRMT2,ENSG00000160310,HPA029591,AB_10601250,uncertain,Normal cervix,2005,Female,55,Glandular cells,low,moderate,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/29591/62525_B_8_3.jpg
+PRMT2,ENSG00000160310,HPA029591,AB_10601250,uncertain,Normal cervix,2005,Female,55,Squamous epithelial cells,low,moderate,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/29591/62525_B_8_3.jpg
+CMTM8,ENSG00000170293,HPA055077,AB_2682691,approved,Normal cervix,1773,Female,36,Glandular cells,low,weak,75%-25%,cytoplasmic/membranous,https://images.proteinatlas.org/55077/124739_B_9_3.jpg
+CMTM8,ENSG00000170293,HPA055077,AB_2682691,approved,Normal cervix,1773,Female,36,Squamous epithelial cells,low,weak,75%-25%,"cytoplasmic/membranous,nuclear",https://images.proteinatlas.org/55077/124739_B_9_3.jpg
+CMTM8,ENSG00000170293,HPA055077,AB_2682691,approved,Normal cervix,3401,Female,36,Glandular cells,low,weak,75%-25%,cytoplasmic/membranous,https://images.proteinatlas.org/55077/124739_B_8_3.jpg
+CMTM8,ENSG00000170293,HPA055077,AB_2682691,approved,Normal cervix,3401,Female,36,Squamous epithelial cells,low,weak,75%-25%,"cytoplasmic/membranous,nuclear",https://images.proteinatlas.org/55077/124739_B_8_3.jpg
+CMTM8,ENSG00000170293,HPA055077,AB_2682691,approved,Normal cervix,4490,Female,26,Glandular cells,low,weak,75%-25%,cytoplasmic/membranous,https://images.proteinatlas.org/55077/124739_B_7_3.jpg
+CMTM8,ENSG00000170293,HPA055077,AB_2682691,approved,Normal cervix,4490,Female,26,Squamous epithelial cells,low,weak,75%-25%,"cytoplasmic/membranous,nuclear",https://images.proteinatlas.org/55077/124739_B_7_3.jpg
+SERPINB6,ENSG00000124570,HPA009668,AB_1079919,enhanced,Normal cervix,2005,Female,55,Glandular cells,medium,moderate,>75%,cytoplasmic/membranous,https://images.proteinatlas.org/9668/24629_B_8_3.jpg
+SERPINB6,ENSG00000124570,HPA009668,AB_1079919,enhanced,Normal cervix,2005,Female,55,Squamous epithelial cells,not detected,weak,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/9668/24629_B_8_3.jpg
+SERPINB6,ENSG00000124570,HPA009668,AB_1079919,enhanced,Normal cervix,2434,Female,65,Glandular cells,medium,moderate,>75%,cytoplasmic/membranous,https://images.proteinatlas.org/9668/24629_B_7_3.jpg
+SERPINB6,ENSG00000124570,HPA009668,AB_1079919,enhanced,Normal cervix,2434,Female,65,Squamous epithelial cells,not detected,weak,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/9668/24629_B_7_3.jpg
+SERPINB6,ENSG00000124570,HPA009668,AB_1079919,enhanced,Normal cervix,3313,Female,39,Glandular cells,medium,moderate,>75%,cytoplasmic/membranous,https://images.proteinatlas.org/9668/24629_B_9_3.jpg
+SERPINB6,ENSG00000124570,HPA009668,AB_1079919,enhanced,Normal cervix,3313,Female,39,Squamous epithelial cells,not detected,weak,<25%,cytoplasmic/membranous,https://images.proteinatlas.org/9668/24629_B_9_3.jpg
+SERPINB6,ENSG00000124570,HPA012736,AB_1856729,enhanced,Normal cervix,2005,Female,55,Squamous epithelial cells,medium,moderate,>75%,cytoplasmic/membranous,https://images.proteinatlas.org/12736/28541_B_8_3.jpg
+SERPINB6,ENSG00000124570,HPA012736,AB_1856729,enhanced,Normal cervix,3313,Female,39,Squamous epithelial cells,medium,moderate,>75%,cytoplasmic/membranous,https://images.proteinatlas.org/12736/28541_B_9_3.jpg
