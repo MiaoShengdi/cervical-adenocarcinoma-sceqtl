@@ -156,7 +156,12 @@ backed by files in `10_revision_intermediate/`:
 - **Predicted doublets (5,615; 9.0%) are removed from all primary analyses**
   (56,964 cells, 23,023 T cells; 62,579 and 24,473 before removal). The
   doublet-retained analysis is kept as a sensitivity analysis
-  (`doublet_retained_pseudobulk.csv`; Table S5).
+  (`doublet_retained_pseudobulk.csv`; Table S5). A further ≥10-cell-per-donor
+  filter applied to the doublet-retained dataset is reported in Table S5
+  (columns N–R; `expr_min10_sensitivity.csv`): ATP6V1G2 in CD8 cytotoxic cells
+  was the only nominal association (P = 0.031; all FDR ≥ 0.877), and all ten
+  donors contributed ≥25 cells to the primary CMTM8 Treg comparison, so the
+  filter does not change that primary estimate.
 - **Donor composition is tested at the donor level** (exact Wilcoxon, four
   normal vs six ADC donors): Treg 7.0% → 18.3%, exhausted CD8 0.3% → 8.5%,
   P = 0.0095 (2/210), P = 0.0159 after excluding GSM6360688. Per-donor values and
