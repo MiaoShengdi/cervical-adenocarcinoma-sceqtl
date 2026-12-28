@@ -16,9 +16,12 @@ Column names are self-explanatory; brief descriptions are given below.
 | `first_round_sensitivity_candidates.csv` | 22 | The same sensitivity analysis restricted to PRMT2, CMTM8 and SERPINB6 across the seven T-cell subsets. |
 | `spatial_toplabel_counts.csv` | 11 | Visium spots by section and top-scoring label-transfer label. |
 | `spatial_marker_means_by_label.csv` | 11 | Mean SCT-scaled marker expression (VWF, PECAM1, KDR, CLDN5, DCN, COL1A1, EPCAM, KRT8, CD3D, CD3E) per section and label group. |
+| `S11_palindromic_strict.csv` | 10,811 | Strict palindromic sensitivity analysis recomputed with the primary estimators (first-order Wald SE; fixed-effect IVW): 580 nominal (5.4%), no FDR-significant estimate, minimum q = 0.882, λGC = 1.048. |
+| `random_effects_ivw_all.csv` | 12,309 | Multiplicative random-effects IVW sensitivity analysis (TwoSampleMR default for multi-instrument exposures): 610 nominal estimates, minimum q = 0.960. |
 
 ## scripts/
 
 Revision analysis scripts (run on the original data paths, as elsewhere in the repository):
 `first_round_mr.R`, `pb_doublet_retained.R`, `spatial_summary.R`, `spatial_detect.R`,
-`stats_part1.py`, `stats_part2.R`, `make_fig3_doublet.R`.
+`stats_part1.py`, `stats_part2.R`, `make_fig3_doublet.R`, `random_effects_ivw.R`.
+The strict palindromic analysis is `03_mr/07_palindromic_strict.py`.

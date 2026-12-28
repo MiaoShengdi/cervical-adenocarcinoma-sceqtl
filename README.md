@@ -40,7 +40,7 @@ All input data are public and were not re-distributed here.
 | `08_tables` | derived tables that feed the figures and supplementary files |
 | `09_manuscript` | archived earlier draft text and builder (superseded; its numbers are not used in the revised manuscript) |
 | `10_revision_intermediate` | intermediate tables added in revision (see its own `README.md`) |
-| `11_hpa_ihc` | Human Protein Atlas v26 immunohistochemistry XML, extraction script and patient-level/summary tables (Tables S14–S15; Figure S3) |
+| `11_hpa_ihc` | Human Protein Atlas v26 immunohistochemistry XML, extraction script and patient-level/summary tables (Tables S14–S15; no HPA image is reproduced) |
 
 Scripts are numbered in the order they were run inside each folder.
 
@@ -104,12 +104,18 @@ The rule retains the strongest instrument for each pair: repeated records
 differed in effect size (median 14% of the larger absolute estimate) and
 reversed sign in 451 groups. This is stated in the Methods and the limitations.
 A stricter sensitivity analysis removes every palindromic variant regardless of
-frequency (`03_mr/07_palindromic_strict.py`), leaving 10,811 estimates, 403
-nominal (3.7%) and no FDR-significant estimate; RAC1 remains the strongest
-signal. Outputs are `S7_MR_all_new.csv`, `S8_harmonised_new.csv`,
-`S2_sensitivity_new.csv`, `S4_squamous_new.csv` and
-`S11_palindromic_strict.csv`; `08_tables/05_build_supplementary_workbook.py`
-assembles supplementary Tables S1–S11 from them.
+frequency (`03_mr/07_palindromic_strict.py`), leaving 10,811 estimates. It is
+recomputed with the same first-order Wald standard errors and fixed-effect
+IVW as the primary analysis: 580 nominal (5.4%), no FDR-significant estimate
+(minimum q = 0.882), λGC = 1.048; RAC1 remains the strongest signal
+(`10_revision_intermediate/S11_palindromic_strict.csv`). A multiplicative
+random-effects IVW sensitivity analysis (`10_revision_intermediate/scripts/random_effects_ivw.R`,
+TwoSampleMR default for multi-instrument exposures) gave 610 nominal estimates
+and minimum q = 0.960 without changing any conclusion
+(`10_revision_intermediate/random_effects_ivw_all.csv`). The primary outputs
+are `S7_MR_all_new.csv`, `S8_harmonised_new.csv`, `S2_sensitivity_new.csv` and
+`S4_squamous_new.csv`; supplementary Tables S1–S15 and the README sheet are
+distributed in the revision workbook.
 
 Figures 2 and 3 were redrawn from the collapsed table with
 `07_figures/11_fig2_v4.R`, `07_figures/12_fig3D_pph4_v4.R` and
@@ -165,9 +171,12 @@ backed by files in `10_revision_intermediate/`:
 - **First-round (unconditional) eQTL sensitivity** addressing the winner's
   curse of the repeated-record collapse: `first_round_sensitivity_summary.csv`,
   `first_round_sensitivity_candidates.csv`.
-- **Spatial label transfer is presented as illustrative** and checked against
+- **Spatial label transfer is presented as exploratory** and checked against
   marker expression at spot level: `spatial_toplabel_counts.csv`,
-  `spatial_marker_means_by_label.csv`.
+  `spatial_marker_means_by_label.csv`. The spatial panels are shown in
+  Supplementary Figure S3 (one section per group; labels are not supported by
+  marker genes and are not interpreted); the main Figure 1 contains single-cell
+  panels only.
 - **Descriptive HPA immunohistochemistry reference** added in `11_hpa_ihc/`:
   patient-level HPA version 26 records for PRMT2, CMTM8 and SERPINB6 in 58
   cervical cancer patient-by-antibody records (29 unique patients) and 24 normal
@@ -175,7 +184,9 @@ backed by files in `10_revision_intermediate/`:
   at medium or high), whereas PRMT2 and CMTM8 were largely undetected in tumour
   cells (0/12 and 1/12; 0/11 at medium or high). These annotations are not
   linked to genotype, do not resolve T-cell subsets and are not independent
-  validation (Methods 2.11, Section 3.7, Tables S14–S15, Figure S3).
+  validation (Methods 2.11, Discussion, Tables S14–S15). No HPA image is
+  reproduced in the manuscript or supplement: HPA images are licensed CC BY-SA
+  4.0, which is not compatible with MDPI's CC BY 4.0.
 
 The revision scripts that produced these tables are in
 `10_revision_intermediate/scripts/` and `11_hpa_ihc/extract_hpa_ihc.py`.

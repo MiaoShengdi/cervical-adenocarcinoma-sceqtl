@@ -1,8 +1,9 @@
 # 11_hpa_ihc — Human Protein Atlas immunohistochemistry reference
 
 Descriptive protein-level reference for the three candidate genes (*PRMT2*, *CMTM8*, *SERPINB6*),
-added in revision (Manuscript Section 2.11 Methods, Section 3.7 Results; Tables S14 and S15;
-Figure S3).
+added in revision (Methods 2.11 and Discussion; Tables S14 and S15). No HPA image is reproduced
+in the manuscript or supplement: HPA images are licensed CC BY-SA 4.0, which is not compatible
+with MDPI's CC BY 4.0.
 
 **This is not independent validation.** HPA sections are not linked to germline genotype, HPA
 annotates tumour cells rather than T-cell subsets, and only two to three adenocarcinoma
@@ -37,7 +38,6 @@ expression data.").
 | `hpa_cervical_cancer_patient_level.csv` | 58 patient-by-antibody records from 29 unique cervical cancer patients (5 antibodies) |
 | `hpa_normal_cervix.csv` | 24 patient-by-cell-type-by-antibody records from normal cervix (glandular cells and squamous epithelial cells) |
 | `hpa_summary_by_antibody.csv` | 5 antibody-level summary rows (normal cervix staining; counts of high / medium / low / not detected; squamous cell carcinoma, NOS and adenocarcinoma, NOS counts; adenocarcinoma patients with staining grade) |
-| `Figure_S3_HPA_IHC.jpg` | Representative sections shown in Supplementary Figure S3 (assembled from HPA images without colour adjustment) |
 | `hpa_parsed.json` | Intermediate parsed XML content |
 
 Columns of the patient-level tables follow HPA annotations: `Staining` (High, Medium, Low or
@@ -73,6 +73,7 @@ Requires `lxml`. The script writes the CSV tables and `hpa_parsed.json` into thi
 
 ## Licence and attribution
 
-Data and images from the Human Protein Atlas (https://www.proteinatlas.org), version 26,
-licensed under CC BY-SA 4.0. The manuscript cites the HPA tissue map (Uhlén et al., Science
-2015, 347, 1260419) and the HPA database (version 26).
+Data from the Human Protein Atlas (https://www.proteinatlas.org), version 26,
+are licensed under CC BY-SA 4.0. The manuscript cites the HPA tissue map (Uhlén et al., Science
+2015, 347, 1260419) and the HPA database (version 26). No HPA images are redistributed here or
+in the manuscript/supplement.

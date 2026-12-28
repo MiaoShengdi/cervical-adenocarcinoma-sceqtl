@@ -1,72 +1,88 @@
 # -*- coding: utf-8 -*-
-"""严格敏感性：剔除全部回文变异后重算 MR 汇总"""
-import csv, math
-from pathlib import Path
+"""Strict palindromic sensitivity analysis (Table S11).
+
+Removes every palindromic variant, collapses repeated gene-cell-SNP records
+by the smallest exposure P value (tie-break: larger |beta|), and recomputes
+each gene-cell estimate with the same estimators as the primary analysis:
+the first-order Wald standard error for single-instrument exposures and
+fixed-effect inverse-variance weighting for multi-instrument exposures.
+
+Inputs are rounded to four decimals before calculation, matching the
+precision of the distributed supplementary Tables S8 and S11.
+"""
+from __future__ import annotations
+
+import csv
+import math
 from collections import defaultdict
+from pathlib import Path
 
-MR = Path(r"E:\宫颈腺癌sceqtl\论文撰写\_build\section_restructure_work\final_mr")
-rows = list(csv.DictReader(open(MR / "S8_harmonised_new.csv", encoding="utf-8-sig")))
-print("total rows", len(rows))
+S8 = Path(r"E:\宫颈腺癌sceqtl\论文撰写\_build\section_restructure_work\final_mr\S8_harmonised_new.csv")
+OUT = Path(__file__).resolve().parents[1] / "10_revision_intermediate" / "S11_palindromic_strict.csv"
 
-def f(x):
-    return float(x) if x not in ("", None, "NA") else None
 
-grp = defaultdict(list)
-for r in rows:
-    if r["used"].upper() != "TRUE":
-        continue
-    if r["palindromic"].upper() == "TRUE":
-        continue
-    grp[r["id.exposure"]].append(r)
+def bh_q(pvals: list[float]) -> list[float]:
+    m = len(pvals)
+    order = sorted(range(m), key=lambda i: pvals[i])
+    q = [0.0] * m
+    prev = 1.0
+    for rank in range(m - 1, -1, -1):
+        i = order[rank]
+        prev = min(prev, pvals[i] * m / (rank + 1))
+        q[i] = prev
+    return q
 
-ests = []
-for k, v in grp.items():
-    bx = [f(r["beta.exposure"]) for r in v]
-    by = [f(r["beta.outcome"]) for r in v]
-    sx = [f(r["se.exposure"]) for r in v]
-    sy = [f(r["se.outcome"]) for r in v]
-    if any(x is None or y is None for x, y in zip(bx, by)):
-        continue
-    ok = [(a, b, c, d) for a, b, c, d in zip(bx, by, sx, sy) if a and b and c and d]
-    if not ok:
-        continue
-    if len(ok) == 1:
-        a, b, c, d = ok[0]
-        beta = b / a
-        se = math.sqrt((d ** 2) / (a ** 2) + (b ** 2 * c ** 2) / (a ** 4))
-        nsnp = 1
-    else:
-        wx = [a ** 2 / (d ** 2) for a, b, c, d in ok]
-        beta = sum(wi * b for wi, (a, b, c, d) in zip(wx, ok)) / sum(wx)
-        se = math.sqrt(1.0 / sum(wx))
-        nsnp = len(ok)
-    z = beta / se
-    p = 2 * (1 - 0.5 * (1 + math.erf(abs(z) / math.sqrt(2))))
-    ests.append((k, nsnp, beta, se, p))
 
-ests.sort(key=lambda x: x[4])
-m = len(ests)
-qs = []
-prev = 1.0
-for i in range(m - 1, -1, -1):
-    q = min(prev, ests[i][4] * m / (i + 1))
-    qs.append(q)
-    prev = q
-qs = qs[::-1]
-nominal = sum(1 for e in ests if e[4] < 0.05)
-minq = min(qs)
-zmed = sorted(e[4] for e in ests)[m // 2]
-print("estimates", m)
-print("nominal", nominal, round(100 * nominal / m, 1))
-print("min q", round(minq, 3), "FDR<0.05:", sum(1 for q in qs if q < 0.05))
-print("median P", round(zmed, 4))
-print("top:", [(e[0].split('__')[-1], e[0].split('__')[0], e[1], round(e[4], 5)) for e in ests[:5]])
+def main() -> None:
+    rows = list(csv.DictReader(S8.open(encoding="utf-8-sig")))
+    rows = [r for r in rows if r["palindromic"].upper() == "FALSE" and r["alignable"].upper() == "TRUE"]
 
-with open(MR / "S11_palindromic_strict.csv", "w", newline="", encoding="utf-8-sig") as fh:
-    w = csv.writer(fh)
-    w.writerow(["id.exposure", "Gene", "Cell ID", "nSNP (non-palindromic)", "b", "se", "P", "q (BH)"])
-    for (k, nsnp, beta, se, p), q in zip(ests, qs):
-        parts = k.split("__")
-        w.writerow([k, parts[-1], parts[0], nsnp, round(beta, 4), round(se, 4),
-                    f"{p:.4e}", round(q, 3)])
-print("written S11")
+    best: dict[tuple[str, str, str], tuple[tuple[float, float], dict]] = {}
+    for r in rows:
+        gene = r["exposure"].split("__")[-1]
+        key = (gene, r["CELL_ID"], r["SNP"])
+        score = (float(r["pval.exposure"]), -abs(float(r["beta.exposure"])))
+        if key not in best or score < best[key][0]:
+            best[key] = (score, r)
+
+    groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for _, r in best.values():
+        groups[(r["exposure"].split("__")[-1], r["CELL_ID"])].append(r)
+
+    estimates = []
+    for (gene, cid), v in groups.items():
+        ctype = v[0]["CELL_TYPE"]
+        ratios, weights = [], []
+        for r in v:
+            bx = round(float(r["beta.exposure"]), 4)
+            by = round(float(r["beta.outcome"]), 4)
+            sy = round(float(r["se.outcome"]), 4)
+            if r["alignment"].endswith("swap"):
+                by = -by
+            ratio = by / bx
+            se = sy / abs(bx)
+            ratios.append(ratio)
+            weights.append(1.0 / se**2)
+        beta = sum(x * w for x, w in zip(ratios, weights)) / sum(weights)
+        se = math.sqrt(1.0 / sum(weights))
+        p = math.erfc(abs(beta / se) / math.sqrt(2.0))
+        estimates.append((gene, ctype, cid, len(v), beta, se, p))
+
+    estimates.sort(key=lambda x: x[6])
+    qs = bh_q([e[6] for e in estimates])
+
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    with OUT.open("w", newline="", encoding="utf-8-sig") as fh:
+        w = csv.writer(fh)
+        w.writerow(["Gene", "Cell type", "Cell ID", "nSNP (non-palindromic)", "b", "SE", "P", "q (BH)"])
+        for (gene, ctype, cid, nsnp, beta, se, p), q in zip(estimates, qs):
+            w.writerow([gene, ctype, cid, nsnp, f"{beta:.4f}", f"{se:.4f}", f"{p:.8g}", f"{q:.4f}"])
+
+    print("estimates", len(estimates))
+    print("nominal", sum(1 for e in estimates if e[6] < 0.05))
+    print("min q", round(min(qs), 3))
+    print("written", OUT)
+
+
+if __name__ == "__main__":
+    main()
